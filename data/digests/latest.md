@@ -1,6 +1,6 @@
-# NJ Land Use Boards — Weekly Digest (2026-11-23)
+# NJ Land Use Boards — Weekly Digest (2026-11-30)
 
-Covers activity since 2026-11-16 and agendas through the next 35 days. 213 of 564 municipalities have parsed records. Upcoming agenda items: 177 · recent decisions: 57.
+Covers activity since 2026-11-23 and agendas through the next 35 days. 239 of 564 municipalities have parsed records. Upcoming agenda items: 161 · recent decisions: 63.
 
 Professionals = the applicant's engineer (Eng), attorney (Atty), planner, traffic engineer and architect: the person, their firm in parentheses, and [testified] when the minutes record them being sworn; blank when no document names them.
 
@@ -8,29 +8,51 @@ Professionals = the applicant's engineer (Eng), attorney (Atty), planner, traffi
 
 | Date | Town | Board | Application | Applicant | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | West Orange | planning | j. 317-26 Resolution Authorizing the Release of Es |  |  | final major site plan, amended site plan, bulk variance (c) |  |
-| 2026-11-23 | West Orange | planning | B171.05 L4 | such term or provision to persons or | BE IT FURTHER, RESOLVED, that a copy of this Resolution shall be made available in the Clerk's office in accordance with applicable law | final major site plan, amended site plan, bulk variance (c) |  |
-| 2026-11-23 | West Orange | planning | Sustainability | Sustainability | Construction shall include green or recycled building materials for majority of floorings, paint, coatings, and ceiling finishes | subdivision, interpretation, concept / informal review |  |
-| 2026-11-23 | North Brunswick | zoning | That if any section paragraph, subdivision, clause | That if any section paragraph, subdivision, clause, sentence, phrase, or provision | WHEREAS, Pilot Fiber proposes to place its telecommunication facilities aerially on utility poles or in underground conduit in the Public Rights-of-Way within the Townshi | subdivision, interpretation |  |
-| 2026-11-23 | Long Branch | combined | ZB26-21 | Douglas Development Corporation Block | 22 residential units are proposed, multi-family use is not permitted in the C-3 Zone | preliminary & final major site plan, use variance (d), bulk variance (c) |  |
-| 2026-11-23 | Cranford | zoning | ZBA24-006 |  | Maximum number of stories permitted is 2.5, where existing and proposed is 3 stories | preliminary & final major site plan, use variance (d), bulk variance (c) |  |
-| 2026-11-23 | Summit | planning | PB-26-288 |  | construct 20 residential units in a multifamily building with commercial space on the first floor | preliminary & final major site plan, variance |  |
-| 2026-11-24 | Fort Lee | zoning | 9-20 | 514 Main Street Fort Lee, LLC | Final Major Site Plan – Five (5) Story, Self-Storage Facility Marc D. Macri, Esq. is representing the applicant | preliminary & final major site plan | Atty: Marc D. Macri |
-| 2026-11-24 | Fort Lee | zoning | 24-26 | Bridgemen Equities, LLC | Final Major Site Plan – Three Unit Dwelling Marc D. Macri, Esq. is representing the applicant | preliminary & final major site plan | Atty: Marc D. Macri |
-| 2026-11-24 | Fort Lee | zoning | 33-26 | 417 Catherine Street, LLC | Final Major Site Plan – Three Unit Dwelling Marc D. Macri, Esq. is representing the applicant | preliminary & final major site plan | Atty: Marc D. Macri |
-| 2026-11-24 | Oakland | zoning | B1604 L9 | the applicant and where the making of such improvements will | WHEREAS, the Chief Financial Officer has verified that the amount is due and that funds are available in account Tax Refund #6-01-55-998-002 Tax Refund | site plan, minor subdivision, major subdivision, use variance (d), bulk variance (c), conditional use, interpretation |  |
-| 2026-11-24 | Holmdel | zoning | ZB-2024-05 | PROFESIONAL SRVS- ST. MINA 828.75 ZB-2024-05 P St. Mina Church R 11/05/26 11/19/26 KMD519283 N | Services R 11/16/26 11/19/26 KMD519265 N Vendor Total: 45,528.81 TOSHI005 Toshiba American Business 26-02281 09/03/26 Town Hall/DPW Copier Maintenan B 3 Town Hall/DPW Cop | subdivision | Eng: Gen'l. Services R 11/16/26 11/19/26 KMD519270 N |
-| 2026-11-24 | Rahway | planning | 08/26 |  |  | minor subdivision, variance |  |
-| 2026-11-24 | Hackettstown | combined | 2026-06 | L. Moises &amp; R. Cajamara |  | minor subdivision, use variance (d), bulk variance (c) |  |
+| 2026-12-01 | Oradell | planning | a. Subdivision, Site Drainage & Soil Moving - |  | Business Buildings & Signage -. c. Regional Planning Coordination -. d. Zoning-. e | subdivision |  |
+| 2026-12-01 | Mount Arlington | combined | B87 L1 | Arlington, Morris County, New Jersey, designated as Block 87 | 3.3 Subdivision: The sale is subject to subdivision approval from the Borough Planning Board, and County Planning Board, if required, which subdivision shall subdivide an | subdivision, use variance (d) |  |
+| 2026-12-01 | Mount Arlington | combined | the cost of recording the Subdivision Deed(s), the | the cost of recording the Subdivision Deed(s), the transfer Deed, and related documents |  | subdivision |  |
+| 2026-12-01 | Mount Arlington | combined | Seller is a public body corporate and politic and  | Seller is a public body corporate and politic and a subdivision of the State of New | Seller is a public body corporate and politic and a subdivision of the State of New Jersey | subdivision |  |
+| 2026-12-01 | Berkeley Heights | zoning | No subdivision shall be permitted or | No subdivision shall be permitted or | construct a whole additional affordable unit, regardless if the fractional unit is less than 0.5 | site plan, subdivision, variance |  |
+| 2026-12-01 | Berkeley Heights | zoning | Completion Schedule (previously known as phasing). | Completion Schedule (previously known as phasing). Final site plan or subdivision | Restricted units must use the same building materials and architectural design elements (for example, plumbing, insulation, or siding) as market-rate units of the same un | final major site plan, subdivision |  |
+| 2026-12-01 | Berkeley Heights | zoning | ii. Developments that have received preliminary or | ii. Developments that have received preliminary or final site plan approval prior to | Development fees shall be imposed and collected when an existing structure undergoes a change to a more intense use, is demolished and replaced, or is expanded, if the ex | final major site plan |  |
+| 2026-12-01 | Summit | zoning | Fees Required (35-6.1E) Residential site plan and  | Fees Required (35-6.1E) Residential site plan and subdivision fees | Minor subdivision $500 $1500 + $500/lot $300 + $200/lot Site plans Preliminary $500 $250 + $250/lot $2,500 + 50/lot or dwelling unit Final 75% of preliminary fee $1,000 + | site plan, minor subdivision, major subdivision, concept / informal review |  |
+| 2026-12-01 | Summit | zoning | Commercial/industrial development applications | Commercial/industrial development applications | 18 * If an application involves 10 or more acres, an additional $100 will be assessed for each acre, or fraction thereof, in excess of 10 acres | minor subdivision, major subdivision, concept / informal review |  |
+| 2026-12-01 | Summit | zoning | One- and two-family development applications | One- and two-family development applications | (Latest additions are indicated by underline, deletions by strikethrough) Page 5 Packet Pg | site plan, final major subdivision, use variance (d), bulk variance (c), conditional use, interpretation |  |
+| 2026-12-01 | Summit | zoning | Residential site plan and subdivision fees | Residential site plan and subdivision fees | Minor subdivision $500 $1500 300 + $500 200/lot Site plans Preliminary $500 250 + $250/lot $2,500 + 50/lot or dwelling unit Final 75% of preliminary fee $1,000 + $50/lot | site plan, minor subdivision, major subdivision, concept / informal review |  |
+| 2026-12-01 | Summit | zoning | the Development Regulations | the Development Regulations | Phase 2 BIKE Project) | subdivision |  |
 | 2026-12-02 | Edgewater | zoning | ICANT57-59 | Commonly known as 108 Undercliff Avenue, Edgewater, NJ | construct a 20-unit multi-family residential building | subdivision |  |
+| 2026-12-02 | Millburn | planning | 26-006 | • App #26-006, JFK-SH Phase II LLC, Upton |  | preliminary & final major site plan |  |
+| 2026-12-02 | Millburn | planning | 26-009 | Stronger Together LLC, Burn Boot Camp |  | preliminary & final major site plan, bulk variance (c) |  |
+| 2026-12-02 | Millburn | planning | 26-008 | Millburn Warehouse LLC | App #26-008, Millburn Warehouse LLC – 50-56 East Willow Street | preliminary & final major site plan, bulk variance (c) |  |
+| 2026-12-02 | Cranbury | zoning | ZBA425-26 | *ZBA425-26 Statewide Facilities LLC |  | preliminary & final major site plan, use variance (d), bulk variance (c) |  |
 | 2026-12-02 | Woodbridge Township | planning | P22-22 |  |  | preliminary & final major site plan, extension | Atty: Donna Jennings |
 | 2026-12-02 | Woodbridge Township | planning | P26-20 |  | expand the existing warehouse facility by approximately 90,440 sq. ft. for use as a refrigerated warehouse to address increased perishable distribution capacity and opera | preliminary & final major site plan, bulk variance (c) | Atty: Jennifer M. Porter |
 | 2026-12-02 | Woodbridge Township | planning | P26-08 |  | The proposed building will contain office space, warehousing and/or fleet repair space | preliminary & final major site plan, bulk variance (c) | Atty: Steven J. Tripp |
+| 2026-12-02 | Middletown | planning | B143 L13 | II. #2026-103 |  | minor subdivision, variance |  |
+| 2026-12-02 | Middletown | planning | B158 L1 | III. #2025-400 | 10.III. #2025-400 – Milano Brothers Builders, LLC, Walada Avenue & Arlington Avenue, Block 158, Lot 1 | preliminary & final major subdivision, variance |  |
+| 2026-12-02 | Wall | zoning | New and | New and | construct a garage, driveway expansion, and storage shed Tentatively carried to March 17, 2027, with no additional noticing required | preliminary & final major site plan, use variance (d), bulk variance (c) |  |
+| 2026-12-02 | Paterson | planning | LING1-973-321 |  | Variances are requested for the following: lot area, as 5,000 square feet is required and 3,533 square feet is existing; lot width, as fifty (50) feet is required and 35 | site plan, minor subdivision, bulk variance (c) | Eng: Joseph Spa |
+| 2026-12-03 | Englewood | planning | B2507 L1 and 4 | 240 Humphrey Street Associates, LLC (continuation) | Preliminary Site Plan Approval to consolidate Lots 1 and 4 in Block 2507, demolish existing improvements, and construct a three-story medical office building with first-f | preliminary major site plan, minor subdivision | Atty: Matthew G. Capizzi, Robert L. Falkenstern |
+| 2026-12-03 | Paramus | planning | B103 L5 | MDF Properties, LLC.-154 Route 4 |  | minor site plan, major site plan | Atty: Robert Inglima |
 | 2026-12-03 | Paramus | planning | B7004 L6 |  |  | final major site plan, bulk variance (c) | Eng: Mr. Cory Vandervalk, P.E |
 | 2026-12-03 | Paramus | planning | B7101 L4.Q | ******Avant Estates, LLC.-232 Oradell Avenue |  | major site plan |  |
+| 2026-12-03 | Princeton | planning | OF38-42 | Witherspoon Holdings, LLC |  | preliminary & final major site plan, variance |  |
+| 2026-12-03 | Freehold Borough | planning | B105 L27 & 28 |  |  | preliminary & final major site plan, variance |  |
+| 2026-12-03 | Freehold Borough | planning | B72.11 L1.05 & 1.06 |  | Variance relief was approved for: 1) exceeding maximum building height of 38.5 ft, when 35 ft is permitted; and, 2) grading and clearing within the Scenic Corridor requir | preliminary & final major site plan, bulk variance (c), extension |  |
+| 2026-12-03 | Freehold Borough | planning | B28.13 L7.03 |  | permit the distribution of swimming pools and spa vacuums business/use at this property, of which is not a permitted use in the LTW-40 zone | site plan, minor subdivision, extension, variance |  |
+| 2026-12-03 | Freehold Borough | planning | B93.02 L35 |  | Bulk variance relief sought for deficient lot area of 20,740 sf, when 25,000 sf is required | subdivision, bulk variance (c), extension |  |
+| 2026-12-03 | Freehold Township | planning | B105 L27 & 28 |  |  | preliminary & final major site plan, variance |  |
+| 2026-12-03 | Freehold Township | planning | B72.11 L1.05 & 1.06 |  | Variance relief was approved for: 1) exceeding maximum building height of 38.5 ft, when 35 ft is permitted; and, 2) grading and clearing within the Scenic Corridor requir | preliminary & final major site plan, bulk variance (c), extension |  |
+| 2026-12-03 | Freehold Township | planning | B28.13 L7.03 |  | permit the distribution of swimming pools and spa vacuums business/use at this property, of which is not a permitted use in the LTW-40 zone | site plan, minor subdivision, extension, variance |  |
+| 2026-12-03 | Freehold Township | planning | B93.02 L35 |  | Bulk variance relief sought for deficient lot area of 20,740 sf, when 25,000 sf is required | subdivision, bulk variance (c), extension |  |
 | 2026-12-03 | Howell | planning | Lanes Mill investors | Lanes Mill investors | Application of Lanes Mill investors as applicant and owner proposes to | preliminary & final major site plan |  |
 | 2026-12-03 | Howell | planning | Edward and Dorothy Morgan as Applicants and Owners | Edward and Dorothy Morgan as Applicants and Owners | Application of Edward and Dorothy Morgan as Applicants and Owners | preliminary & final major subdivision |  |
 | 2026-12-03 | Howell | planning | Howell Crossing LLC | Howell Crossing LLC | Application of Howell Crossing LLC as applicant and Owner seeking a | preliminary & final major site plan, extension, variance |  |
+| 2026-12-03 | Franklin Township | zoning | B90 L3 | Hamilton Street, Somerset; Block 90 |  | preliminary & final major site plan |  |
+| 2026-12-03 | Franklin Township | zoning | ZBA-24-0001 | File # | Completed Electric Vehicle charging stations must be installed over a six-year period (1/3 at time completion of construction, 1/3 within 3 years of completion of constru | preliminary & final major site plan |  |
+| 2026-12-03 | Franklin Township | zoning | ZBA-19-0004 | (Docket ZBA-19-00040) for construction of a 21,083 square feet house of worship. By resolution | 1 Page 5 of 17 • Construction of a 21,083 square foot place of worship including a 6,864 square foot worship area (as well as ancillary areas such as a warming kitchen, r | final major site plan, preliminary major site plan, use variance (d), bulk variance (c), conditional use |  |
+| 2026-12-03 | Franklin Township | zoning | Applicant shall obtain final site plan approval fr | Applicant shall obtain final site plan approval from the BOARD prior to any construction | Per the ordinance, "building height" is measured as the "vertical distance measured from the average elevation of the finished grade at the front of the building to the h | final major site plan |  |
+| 2026-12-15 | Englishtown | combined | B5 L6 |  |  | major subdivision, use variance (d), extension |  |
 | 2026-12-16 | Jackson Township | combined | JPO JACKSON LP/GRAND HARMONY (AMENDED SITE PLAN 83 | JPO JACKSON LP/GRAND HARMONY (AMENDED SITE PLAN 837-3) |  | preliminary & final major site plan, amended site plan | Eng: PDS/BILL STEVENS |
 | 2026-12-16 | Jackson Township | combined | TIFERES CHAIM INC. (USE VARIANCE 3551) | TIFERES CHAIM INC. (USE VARIANCE 3551) | A USE VARIANCE TO PERMIT DEVELOPMENT OF SINGLE FAMILY DWELLINGS AT A DENSITY HIGHER THAN 1 UNIT PER 3 ACRES TO CREATE 15 LOTS TO BE 13 SINGLE FAMILY DWELING LOTS AND 2 ST | preliminary & final major site plan, use variance (d) | Eng: HALER CONSULTING/ERIC HALPERT, PDS/ BILL STEVENS |
 | 2026-12-17 | Woodbridge Township | zoning | Z25-69 |  |  | minor subdivision, bulk variance (c), extension | Atty: Timothy Little |
@@ -40,7 +62,7 @@ Professionals = the applicant's engineer (Eng), attorney (Atty), planner, traffi
 ### Absecon
 
 
-New documents since last digest: 1144 (agenda, application, checklist, minutes)
+New documents since last digest: 1226 (agenda, application, checklist, minutes)
 
 ### Brigantine
 
@@ -54,9 +76,8 @@ New documents since last digest: 30 (application, checklist, notice, ordinance, 
 
 ### Hammonton
 
-Upcoming meetings with posted agendas: 2026-11-23  
 
-New documents since last digest: 217 (agenda, minutes, ordinance, site_plan)
+New documents since last digest: 251 (agenda, minutes, notice, ordinance, site_plan)
 
 ### Margate City
 
@@ -66,36 +87,38 @@ New documents since last digest: 217 (agenda, minutes, ordinance, site_plan)
 | Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
 |---|---|---|---|---|---|---|---|
 | 2027-03-01 | planning | Notice of Award of Contract- |  |  | — | heard |  |
-| 2026-10-29 | planning | B110.01 L9 | S HANOVER AVENUE (BLOCK 110.01 | Board Member Palmisano asked about the proposed governor's strip and street trees. questioned whether the dwelling could be repositioned to improve tBhoea sridd eM yeamrd | bulk variance (c) | approved |  |
-| 2026-10-29 | planning | B119 L11 | S RUMSON AVENUE, (BLOCK 119, LOT 11, ZONE S-60) | EGsoqld.,stein, Esq. appeared on behalf of the applicants and provided an overview of the Gapapblriciealtlieo nC aanndn roe,q uested variance relief. architect for the ap | bulk variance (c) | approved |  |
-| 2026-10-29 | planning | B115 L1 | VENTNOR AVENUE, (BLOCK 115 | He discussed the property's prior variance approval, the proposed fence lJoocna Btioanrn, nheairgth, borhood character, and the applicants' desire to maintain privacy and | bulk variance (c) | approved |  |
-| 2026-10-29 | planning | B510.02 L56 | N HUNTINGTON AVENUE, (BLOCK 510.02, LOT 56, ZONE S-25) | Christoph eCrh rMis.t Bopahyelirn Mso. nB,a Eysliqn.s,on, Esq. appeared on behalf of the applicants and provided an overview of the application, including the property's | bulk variance (c) | approved |  |
-| 2026-10-29 | planning | B307.01 L5 | WINCHESTER AVENUE, (BLOCK 307.01 | install a 4-foot-high picket fence along the Frontenac Avenue side of the property | bulk variance (c) | carried |  |
 
-New documents since last digest: 167 (agenda, minutes, notice, ordinance, resolution, schedule)
+New documents since last digest: 171 (agenda, minutes, notice, ordinance, resolution, schedule)
+
+### Northfield
+
+Upcoming meetings with posted agendas: 2026-12-03  
+
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-03 | planning | B66 L11 |  | B66 L11; B69 L1.02 |  | — |  |
+| 2026-12-03 | planning | B95 L44 |  | B95 L44 |  | use variance (d) |  |
+
+New documents since last digest: 54 (agenda, application, checklist, fee_schedule, minutes, notice, ordinance, site_plan)
 
 ### Port Republic
 
 
-**Recent decisions / hearings**
-
-| Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-10-29 | combined | B24 L34 | English Creek Road (Block 24 | 400 English Creek Road (Block 24, Lot 34) – Cultivate Power, LLC City Attorney William Kaufmann provided an overview of the proposed Redevelopment Agreement and Lease wit | — | carried |  |
-
-New documents since last digest: 65 (agenda, application, checklist, minutes, notice)
+New documents since last digest: 78 (agenda, minutes, notice)
 
 ## Bergen County
 
 ### Allendale
 
 
-New documents since last digest: 100 (agenda, minutes)
+New documents since last digest: 100 (agenda, minutes, resolution)
 
 ### East Rutherford
 
 
-New documents since last digest: 314 (agenda, minutes, notice)
+New documents since last digest: 326 (agenda, minutes, notice)
 
 ### Edgewater
 
@@ -111,52 +134,51 @@ Upcoming meetings with posted agendas: 2026-12-02, 2026-12-16
 
 New documents since last digest: 694 (agenda, minutes)
 
+### Elmwood Park
+
+
+New documents since last digest: 32 (agenda, minutes)
+
 ### Emerson
 
 
-New documents since last digest: 114 (agenda, application, minutes, notice, ordinance, resolution, site_plan)
+New documents since last digest: 118 (agenda, application, minutes, notice, ordinance, resolution, site_plan)
 
 ### Englewood
 
-Upcoming meetings with posted agendas: 2026-11-24  
-
-New documents since last digest: 948 (agenda, notice)
-
-### Fort Lee
-
-Upcoming meetings with posted agendas: 2026-11-23, 2026-11-24  
+Upcoming meetings with posted agendas: 2026-12-03  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-24 | zoning | 9-20 | 514 Main Street Fort Lee, LLC | B3655 L3 | Final Major Site Plan – Five (5) Story, Self-Storage Facility Marc D. Macri, Esq. is representing the applicant | preliminary & final major site plan | Atty: Marc D. Macri |
-| 2026-11-24 | zoning | 15-26 | 820 Fairview, LLC | B352 L7 | Docket #15-26 820 Fairview, LLC 820 Fairview Lane APPROVED Block 352, Lot 7 Reconsideration - Two Unit Dwelling Marc D. Macri, Esq. is representing the applicant | — | Atty: Marc D. Macri |
-| 2026-11-24 | zoning | 24-26 | Bridgemen Equities, LLC | B6051 L7 | Final Major Site Plan – Three Unit Dwelling Marc D. Macri, Esq. is representing the applicant | preliminary & final major site plan | Atty: Marc D. Macri |
-| 2026-11-24 | zoning | 33-26 | 417 Catherine Street, LLC | B4055 L11 | Final Major Site Plan – Three Unit Dwelling Marc D. Macri, Esq. is representing the applicant | preliminary & final major site plan | Atty: Marc D. Macri |
-| 2026-11-24 | zoning | 34-26 | Steven & Ann Collazuol | B6053 L15 | Docket #34-26 Steven & Ann Collazuol 375 Lincoln Avenue Block 6053, Lot 15 Two Unit Dwelling Marc D. Macri, Esq. is representing the applicant | — | Atty: Marc D. Macri |
-| 2026-11-24 | zoning | 23-26 | V Luppino, LLC | B4453 L1 | Docket #23-26 V Luppino, LLC 502 Lewis Street Block 4453, Lot 1 Two Unit Dwelling Marc D. Macri, Esq. is representing the applicant | — | Atty: Marc D. Macri |
-| 2026-11-24 | zoning | 26-26 | 1222 16th, LLC | B1553 L4 | Docket #26-26 1222 16th, LLC 1222 Sixteenth Street Block 1553, Lot 4 Two Unit Dwelling Marc D. Macri, Esq. is representing the applicant | — | Atty: Marc D. Macri |
-| 2026-11-24 | zoning | 27-26 | Mario Jacovino | B2354 L4 | Docket #27-26 Mario Jacovino 260 Elsmere Place Block 2354, Lot 4 Single Family Dwelling Marc D. Macri, Esq. is representing the applicant | — | Atty: Marc D. Macri |
-| 2026-11-24 | zoning | 28-26 | Wai Ming & Maria Yee | B1055 L11 | Docket #28-26 Wai Ming & Maria Yee 1153 Sixteenth Street Block 1055, Lot 11 Two Family Dwelling Marc D. Macri, Esq. is representing the applicant | — | Atty: Marc D. Macri |
+| 2026-12-03 | planning | PB-26-010 |  Docket |  |  | — |  |
+| 2026-12-03 | planning | PB-26-012 | 240 Humphrey Street Associates, LLC (revised documents) |  |  | — | Atty: Matthew G. Capizzi |
+| 2026-12-03 | planning | B2507 L1 and 4 | 240 Humphrey Street Associates, LLC (continuation) | B2507 L1 and 4 | Preliminary Site Plan Approval to consolidate Lots 1 and 4 in Block 2507, demolish existing improvements, and construct a three-story medical office building with first-f | preliminary major site plan, minor subdivision | Atty: Matthew G. Capizzi, Robert L. Falkenstern |
+
+New documents since last digest: 956 (agenda, minutes, notice)
+
+### Fort Lee
+
 
 **Recent decisions / hearings**
 
 | Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-10-27 | zoning | 19-26 |  | Minor Subdivision & Two, Two-Unit Dwellings It was moved by Ms. Hong, seconded by Mr. Liapes and approved on a vote of 5-0 by members Liapes, Joh, Hong, Keller and Sugarm | minor subdivision | approved (5-0) |  |
-| 2026-10-27 | zoning | 6-26 | Jiao Family, LLC | Docket #6-26 Jiao Family, LLC, 1530 Twelfth Street, Block 3852, Lot 14, Two Family Dwelling It was moved by Mr. Luppino, seconded by Mr. Liapes and approved on a vote of | — | approved (7-0) |  |
-| 2026-10-27 | zoning | 27-26 | Mario Jacovino | Docket #27-26 Mario Jacovino, 260 Elsmere Place, Block 2354, Lot 4, Single Family Dwelling It was moved by Ms. Hong, seconded by Mr. Keller and approved on a vote of 7-0 | — | approved (7-0) | Atty: Marc D. Macri |
-| 2026-10-27 | zoning | 28-26 | Wai Ming & Maria Yee | Docket #28-26 Wai Ming & Maria Yee, 1153 Sixteenth Street, Block 1055, Lot 11 Two Family Dwelling It was moved by Mr. Pacheco, seconded by Mr. Liapes and approved on a vo | — | approved (7-0) | Atty: Marc D. Macri |
-| 2026-10-27 | zoning | 15-26 | 820 Fairview, LLC | Docket #15-26 820 Fairview, LLC, 820 Fairview Lane, Block 352, Lot 7, Two Family Dwelling Mr. Khorozian, Esq., stated the applicant has substantially reduced the plans fo | — | approved (7-0) | Atty: Marc D. Macri |
-| 2026-10-27 | zoning | 9-20 | 514 Main Street Fort Lee, LLC | Final Major Site Plan – Five (5) Story, Self-Storage Facility Mr. Khorozian, Esq., representing the applicant, stated we are here tonight seeking Amended Preliminary & Fi | preliminary & final major site plan | approved (7-0) | Atty: Marc D. Macri; Arch: Englewood Cliffs [testified] |
-| 2026-10-27 | zoning | 22-26 | Charanjit Singh | Docket #22-26 Charanjit Singh, 75 Bluff Road, Block 756, Lot 8.01, Single Family Dwelling Mr. Khorozian, representing the applicant, stated we are here tonight looking fo | subdivision, use variance (d), bulk variance (c) | denied (6-1) | Eng: Fort Lee [testified] |
-| 2026-10-27 | zoning | 21-26 | Kai Xiao Fang 2200B Mackay Avenue Block 5951 | add a bathroom to the basement | — | approved (7-0) |  |
-| 2026-10-27 | zoning | 14-26 | 1474 15th Street, LLC | It was moved by Mr. Keller, seconded by Mr. Pacheco and approved on a vote of 6-0 by members Joh, Luppino, Pacheco, Hong, Keller and Sugarman to grant the applicant appro | — | approved (6-0) |  |
-| 2026-10-27 | zoning | 17-26 | GVS 22, LLC | It was moved by Mr. Keller, seconded by Ms. Hong and approved on a vote of 6-0 by members Joh, Luppino, Pacheco, Hong, Keller and Sugarman to grant the applicant approval | — | approved (6-0) |  |
-| 2026-10-26 | planning | 3-26 | PALISADE CENTER MALL |  | site plan | heard (6-0) |  |
+| 2026-11-10 | zoning | 9-20 | 514 Main Street Fort Lee, LLC | Final Major Site Plan – Five (5) Story, Self-Storage Facility Chairman Sugarman stated this resolution is carried to the meeting of November 24, 2026 | preliminary & final major site plan | carried | Atty: Marc D. Macri |
+| 2026-11-10 | zoning | 14-26 | 1474 15th Street, LLC | Docket #14-26, 1474 15th Street, LLC, 1474 Fifteenth Street, Block 3051, Lot 17, Two Unit Dwelling It was moved by Mr. Keller, seconded by Ms. Hong and approved on a vote | — | approved (5-0) |  |
+| 2026-11-10 | zoning | 17-26 | GVS 22, LLC | Docket #17-26, GVS 22, LLC, 1184 Fourteenth Street, Block 1054, Lot 6, Two Unit Dwelling It was moved by Mr. Luppino, seconded by Mr. Keller and approved on a vote of 5-0 | — | approved (5-0) |  |
+| 2026-11-10 | zoning | 21-26 | Kai Xiao Fang, 2200B Mackay Avenue Block 5951 | Docket #21-26 Kai Xiao Fang, 2200B Mackay Avenue Block 5951, Lot 14 Amendment to Two Unit Dwelling – Basement Bathroom of One Unit It was moved by Mr. Keller, seconded by | — | approved (5-0) |  |
+| 2026-11-10 | zoning | 22-26 | Charanjit Singh | Docket #22-26 Charanjit Singh, 75 Bluff Road, Block 756, Lot 8.01, Single Family Dwelling It was moved by Mr. Joh, seconded by Mr. Keller and approved on a vote of 4-0 by | — | denied (4-0) |  |
+| 2026-11-10 | zoning | 29-26 | 241 McElroy, LLC | Final Major Site Plan – Three Unit Dwelling It was moved by Mr. Joh, seconded by Mr. Keller and approved on a vote of 6-0 by members Nitti, Joh, Luppino, Hong, Keller and | preliminary & final major site plan | approved (6-0) |  |
+| 2026-11-10 | zoning | 30-26 | 2140 S St. LLC | Docket #30-26, 2140 S St. LLC, 2140 South Street, Block 5153, Lot 4, Two Unit Dwelling It was moved by Mr. Luppino, seconded by Mr. Keller and approved on a vote of 6-0 b | — | approved (6-0) |  |
+| 2026-11-10 | zoning | 31-26 | Senatore Brothers, LLC | Docket #31-26, Senatore Brothers, LLC, 1427 Fourteenth Street, Block 2854, Lot 7, Two Unit Dwelling It was moved by Mr. Luppino, seconded by Mr. Keller and approved on a | — | approved (6-0) |  |
+| 2026-11-10 | zoning | 32-26 | 2457 Camner Street, LLC | Docket #32-26, 2457 Camner Street, LLC, 2457 Camner Street, Block 6955, Lot 3, Two Unit Dwelling It was moved by Ms. Hong, seconded by Mr. Joh and approved on a vote of 6 | — | approved (6-0) |  |
+| 2026-11-10 | zoning | 15-26 | 820 Fairview, LLC 820 Fairview Lane | We propose to remove this and construct a new two family dwelling | use variance (d), bulk variance (c) | denied (6-0) | Atty: Marc D. Macri; Arch: Englewood Cliffs [testified] |
+| 2026-11-10 | zoning | 23-26 | V Luppino, LLC 502 Lewis Street | Docket #23-26 V Luppino, LLC 502 Lewis Street, Block 4453, Lot 1, Two Unit Dwelling Chairman Sugarman stated this application is carried to the meeting of November 24, 20 | — | carried | Atty: Marc D. Macri |
+| 2026-11-10 | zoning | 24-26 | Bridgemen Equities, LLC | Final Major Site Plan – Three Unit Dwelling Mr. Macri, representing the applicant, stated we are here tonight seeking approval for a three unit dwelling | preliminary & final major site plan, use variance (d) | heard | Eng: Fort Lee [testified]; Atty: Marc D. Macri; Arch: Englewood Cliffs [testified] |
 
-New documents since last digest: 603 (agenda, minutes)
+New documents since last digest: 607 (agenda, minutes)
 
 ### Hackensack
 
@@ -166,29 +188,39 @@ New documents since last digest: 153 (agenda, application, notice, ordinance, re
 ### Harrington Park
 
 
-New documents since last digest: 28 (application, checklist, notice, other, resolution, schedule, site_plan)
+New documents since last digest: 29 (application, checklist, notice, other, resolution, schedule, site_plan)
 
 ### Little Ferry
 
+Upcoming meetings with posted agendas: 2026-11-30  
 
-New documents since last digest: 273 (agenda, minutes, notice, ordinance)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-11-30 | combined | B24 L4, 5 and 6 | CORNERSTONE EQUITIES LLC | B24 L4, 5 and 6 |  | — |  |
+
+New documents since last digest: 364 (agenda, minutes, notice, ordinance)
 
 ### Mahwah
 
+Upcoming meetings with posted agendas: 2026-11-30, 2026-12-02  
 
-**Recent decisions / hearings**
+**Coming up**
 
-| Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-10-26 | zoning | B135 L416. | Business Administrator stated this resolution is for the cancellation of taxes on Block 135 | construct one on that site today | amended site plan, interpretation | approved |  |
-| 2026-10-26 | zoning | B135 L416 | WHEREAS, Steven Quinones, Owner of Block 135 Lot 416, known as 416 Green Mountain Road in | BE IT FURTHER RESOLVED the Municipal Clerk shall forward a copy of this Resolution to the Property Owner, Tax Assessor, Tax Collector, Chief Financial Officer and Auditor | — | approved |  |
+| 2026-11-30 | planning | B24 L13 & 14 |  | B24 L13 & 14 | construct a single-family home, pool, patio, driveway alteration, septic field and retaining walls | — |  |
+| 2026-12-02 | zoning | 26-1625 | Sarah Gentile | B173 L107 | construct a covered front-entry portico over an existing concrete landing where front-yard setback is not met | variance |  |
+| 2026-12-02 | zoning | 26-1626 | Hindu Samaj, Inc | B132 L1 | permit the installation of a 6-foot security fence, Resolution for Approval | variance |  |
+| 2026-12-02 | zoning | 1466-19A |  | B23 L45 | the demolition of an existing annex with a new 3-story annex proposed and related site improvements | amended site plan |  |
 
-New documents since last digest: 1330 (agenda, minutes, notice)
+New documents since last digest: 1340 (agenda, minutes, notice)
 
 ### Maywood
 
 
-New documents since last digest: 17 (application, notice, ordinance, resolution, schedule, site_plan)
+New documents since last digest: 19 (application, notice, ordinance, resolution, schedule, site_plan)
 
 ### Midland Park
 
@@ -203,88 +235,112 @@ New documents since last digest: 343 (agenda, minutes, notice, resolution)
 | Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
 |---|---|---|---|---|---|---|---|
 | 2026-11-12 | planning | Award Professional Service Contract - Reso No. 194 |  |  | — | heard |  |
-| 2026-10-27 | planning | Change Order #1 - Persistent Construction |  |  | — | heard |  |
-| 2026-10-27 | planning | Award of Professional Service Contract - Reso Nos. |  |  | — | heard |  |
+| 2026-11-12 | planning | Award Professional Service Contract - Reso No. 194 |  |  | — | heard |  |
 
-New documents since last digest: 92 (agenda, notice, ordinance, resolution)
+New documents since last digest: 177 (agenda, notice, resolution)
 
 ### Oakland
 
-Upcoming meetings with posted agendas: 2026-11-24  
+
+New documents since last digest: 270 (agenda, minutes)
+
+### Old Tappan
+
+
+New documents since last digest: 17 (application, minutes, notice, ordinance, resolution, review_letter, schedule)
+
+### Oradell
+
+Upcoming meetings with posted agendas: 2026-12-01  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-24 | zoning | B3804 L12 |  | B3804 L12 |  | — |  |
-| 2026-11-24 | zoning | B1604 L9 | the applicant and where the making of such improvements will | B1604 L9 | WHEREAS, the Chief Financial Officer has verified that the amount is due and that funds are available in account Tax Refund #6-01-55-998-002 Tax Refund | site plan, minor subdivision, major subdivision, use variance (d), bulk variance (c), conditional use, interpretation |  |
-| 2026-11-24 | zoning | Restaurants previously granted site plan approval  | Restaurants previously granted site plan approval for outdoor dining facilities and/or |  | Any changes to the previously approved outdoor dining site plan approval are required to comply with these regulations. c) Every restaurant in a zone where restaurants ar | site plan |  |
-| 2026-11-24 | zoning | Upon receipt of an executed application form and s | Upon receipt of an executed application form and sketch, the municipal official shall |  | This section shall be enforced by the Zoning Officer, Construction Official, the Police Department, and the Board of Health, as to the Sanitary Code | use variance (d), bulk variance (c) |  |
+| 2026-12-01 | planning | a. Subdivision, Site Drainage & Soil Moving - |  |  | Business Buildings & Signage -. c. Regional Planning Coordination -. d. Zoning-. e | subdivision |  |
 
-New documents since last digest: 269 (agenda, minutes)
+New documents since last digest: 108 (agenda, minutes)
 
 ### Palisades Park
 
 
-New documents since last digest: 837 (agenda, minutes, notice)
+New documents since last digest: 838 (agenda, minutes, notice)
 
 ### Paramus
 
-Upcoming meetings with posted agendas: 2026-12-03  
+Upcoming meetings with posted agendas: 2026-12-01, 2026-12-03  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
+| 2026-12-03 | planning | B6702 L1 | Paramus Ridgewood, LLC | B6702 L1; B3311 L3 |  | — |  |
+| 2026-12-03 | planning | B103 L5 | MDF Properties, LLC.-154 Route 4 | B103 L5; B7101 L4.Q |  | minor site plan, major site plan | Atty: Robert Inglima |
+| 2026-12-03 | planning | B413 L4, 5 and 6 | Review of the Plan for the Preliminary Investigation of Block 413 | B413 L4, 5 and 6 | Review of Proposed Mayor and Council Ordinance 2026-40 | — |  |
 | 2026-12-03 | planning | B2001 L17.06 | Jean Nunes-6 Schubert Lane-Block 2001 | B2001 L17.06; B5502 L10.02 |  | — | Eng: Sean McClellan, P.E |
 | 2026-12-03 | planning | B7004 L6 |  | B7004 L6; B6303 L1.01 |  | final major site plan, bulk variance (c) | Eng: Mr. Cory Vandervalk, P.E |
 | 2026-12-03 | planning | B7101 L4.Q | ******Avant Estates, LLC.-232 Oradell Avenue | B7101 L4.Q |  | major site plan |  |
-| 2026-12-03 | planning | B413 L4, 5 and 6 | Plan for the Preliminary Investigation of Block 413 | B413 L4, 5 and 6 | Review of Proposed Mayor and Council Ordinance 2026-40 | — |  |
 
-New documents since last digest: 1427 (agenda, minutes)
+New documents since last digest: 1431 (agenda, minutes)
 
 ### Ramsey
 
+Upcoming meetings with posted agendas: 2026-11-30  
 
-New documents since last digest: 1269 (agenda, minutes)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-11-30 | planning | Identify, and place on the site plan application,  | Identify, and place on the site plan application, the location of the tree(s) sought to |  |  | site plan |  |
+
+New documents since last digest: 1277 (agenda, minutes)
 
 ### Ridgefield Park
 
 
-New documents since last digest: 29 (agenda, application, checklist, minutes, notice)
+New documents since last digest: 134 (agenda, minutes)
 
 ### Ridgewood
 
-Upcoming meetings with posted agendas: 2026-11-24  
+Upcoming meetings with posted agendas: 2026-11-30, 2026-12-01, 2026-12-02  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-24 | zoning | B1303 L18 | in an R-1 Zone. (Continued from October 13, 2026 without further | B1303 L18 | permit the demolition of the existing home and garage and to reconstruct a single-family dwelling with attached garage which would result in a front yard setback on Summi | — |  |
-| 2026-11-24 | zoning | B1510 L10 |  | B1510 L10 | permit the removal of the existing deck and to replace it with an elevated, covered patio with bathroom/changing room addition and additional patio area which would resul | — |  |
-| 2026-11-24 | zoning | B4405 L10 |  | B4405 L10 | permit the construction of a two-story and second floor addition, and new patio which would result in a front yard setback on Walthery Avenue of 33.7 feet and a front yar | — |  |
-| 2026-11-24 | zoning | B3404 L18 |  | B3404 L18 | permit the construction of second floor and two-story additions and attached garage, covered rear porch, gardening area, new patio, sports court and inground pool which w | — |  |
-| 2026-11-24 | zoning | B2609 L9 |  | B2609 L9; B1601 L24; B2109 L1 |  | — |  |
-| 2026-11-24 | zoning | B1608 L4 | Khaledi and Abram | B1608 L4; B2512 L10; B2101 L12; B4606 L23 |  | — |  |
+| 2026-12-02 | zoning | B2110 L1 | ; Block 2110 | B2110 L1; B4308 L23; B3609 L17 |  | — |  |
+| 2026-12-02 | zoning | Authorize Application for Community Development Bl | Authorize Application for Community Development Block Grant |  |  | — |  |
 
-New documents since last digest: 2984 (agenda, application, notice, review_letter, site_plan)
+New documents since last digest: 2989 (agenda, application, notice, review_letter, site_plan)
 
 ### Teaneck
 
 
-New documents since last digest: 78 (agenda, application, checklist, fee_schedule, minutes, ordinance, resolution, site_plan)
+New documents since last digest: 82 (agenda, application, checklist, fee_schedule, minutes, ordinance, resolution, site_plan)
+
+### Tenafly
+
+Upcoming meetings with posted agendas: 2026-12-07  
+
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-07 | zoning | ZB-2026-14 | • Oxford Property Holdings LLC |  | allow a Basketball Court to be constructed at 158 Oxford Drive, citing overage of impervious coverage | — |  |
+| 2026-12-07 | zoning | ZB-2026-15 | • Oxford Property Holdings LLC |  | The Zoning Officer's acceptance of Revision 8 of the lot development plan | — |  |
+
+New documents since last digest: 648 (agenda, application, minutes)
 
 ### Wallington
 
 
-New documents since last digest: 189 (agenda, minutes, notice)
+New documents since last digest: 194 (agenda, minutes, notice)
 
 ### Westwood
 
-Upcoming meetings with posted agendas: 2026-11-24, 2026-12-07  
+Upcoming meetings with posted agendas: 2026-12-07  
 
-New documents since last digest: 615 (agenda, minutes)
+New documents since last digest: 617 (agenda, minutes)
 
 ### Wyckoff
 
@@ -296,7 +352,7 @@ New documents since last digest: 12 (minutes, schedule)
 ### Bass River Township
 
 
-New documents since last digest: 305 (agenda, resolution)
+New documents since last digest: 306 (agenda, notice, resolution)
 
 ### Burlington City
 
@@ -305,13 +361,14 @@ New documents since last digest: 6 (resolution)
 
 ### Burlington Township
 
+Upcoming meetings with posted agendas: 2026-12-01, 2026-12-02  
 
-New documents since last digest: 25 (agenda, application, checklist, notice, resolution, schedule)
+New documents since last digest: 38 (agenda, application, checklist, notice, resolution, schedule, site_plan)
 
 ### Delran Township
 
 
-New documents since last digest: 81 (agenda, checklist, notice, resolution)
+New documents since last digest: 83 (agenda, checklist, notice, resolution)
 
 ### Florence Township
 
@@ -332,7 +389,18 @@ New documents since last digest: 5 (application, notice, ordinance, resolution)
 ### Mansfield Township
 
 
-New documents since last digest: 57 (agenda, minutes, notice, resolution)
+**Recent decisions / hearings**
+
+| Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-11-03 | combined | Resolution 2026-11-3 Award of Contract - A&K Equip |  |  | — | heard |  |
+
+New documents since last digest: 218 (agenda, minutes, notice, resolution)
+
+### Maple Shade
+
+
+New documents since last digest: 603 (agenda, minutes, notice, ordinance, resolution)
 
 ### Medford Lakes
 
@@ -347,7 +415,7 @@ New documents since last digest: 469 (agenda)
 ### North Hanover Township
 
 
-New documents since last digest: 294 (agenda, minutes, notice)
+New documents since last digest: 344 (agenda, minutes, notice)
 
 ### Riverside
 
@@ -357,7 +425,12 @@ New documents since last digest: 149 (agenda, minutes)
 ### Riverton
 
 
-New documents since last digest: 66 (agenda, application, minutes, ordinance, site_plan)
+New documents since last digest: 66 (agenda, minutes, ordinance, site_plan)
+
+### Willingboro
+
+
+New documents since last digest: 219 (application, checklist, notice, resolution)
 
 ## Camden County
 
@@ -366,10 +439,26 @@ New documents since last digest: 66 (agenda, application, minutes, ordinance, si
 
 New documents since last digest: 36 (agenda, application, minutes, ordinance, resolution, site_plan)
 
+### Bellmawr
+
+Upcoming meetings with posted agendas: 2026-12-07  
+
+New documents since last digest: 303 (agenda, minutes)
+
+### Berlin Borough
+
+
+New documents since last digest: 367 (agenda, minutes)
+
+### Berlin Township
+
+
+New documents since last digest: 367 (agenda, minutes)
+
 ### Brooklawn
 
 
-New documents since last digest: 19 (agenda, application, minutes, ordinance)
+New documents since last digest: 267 (agenda, minutes, notice, ordinance)
 
 ### Cherry Hill Township
 
@@ -384,8 +473,9 @@ New documents since last digest: 943 (agenda, application, minutes, site_plan)
 | Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
 |---|---|---|---|---|---|---|---|
 | 2027-06-30 | planning | Resolution 2026-106 Dhanrala, LLC |  |  | — | approved |  |
+| 2026-12-31 | planning | Resolution 2026-95 Appt of ERI to Zoning Officer ( |  |  | — | approved |  |
 
-New documents since last digest: 277 (agenda, minutes, ordinance, resolution)
+New documents since last digest: 277 (agenda, minutes, resolution)
 
 ### Collingswood
 
@@ -394,29 +484,13 @@ New documents since last digest: 13 (application, checklist, notice, resolution)
 
 ### Lawnside
 
-Upcoming meetings with posted agendas: 2026-11-24  
-
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-24 | zoning | B206 L8, 125 |  | B206 L8, 125 | The proposed amendment seeks to: Recognize only the 0.155-acre portion of the property historically used for recreation (basketball court area) as encumbered with Green A | — |  |
 
 New documents since last digest: 113 (agenda, minutes, notice)
 
 ### Lindenwold
 
-Upcoming meetings with posted agendas: 2026-11-23  
 
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-23 | combined | B238 L1.04 |  | B238 L1.04 |  | minor site plan, site plan waiver, variance |  |
-| 2026-11-23 | combined | B243 L4.05 |  | B243 L4.05 |  | — |  |
-| 2026-11-23 | combined | B289 L1.01 |  | B289 L1.01 |  | minor site plan |  |
-
-New documents since last digest: 212 (agenda, minutes, notice)
+New documents since last digest: 330 (agenda, minutes, notice)
 
 ### Somerdale
 
@@ -426,12 +500,12 @@ New documents since last digest: 72 (agenda, application, minutes, notice, ordin
 ### Stratford
 
 
-New documents since last digest: 132 (agenda, minutes, ordinance, resolution, site_plan)
+New documents since last digest: 171 (agenda, minutes, ordinance, resolution, site_plan)
 
 ### Tavistock
 
 
-New documents since last digest: 182 (agenda, application, minutes, ordinance, resolution)
+New documents since last digest: 186 (agenda, minutes, ordinance, resolution)
 
 ### Waterford Township
 
@@ -440,28 +514,59 @@ New documents since last digest: 37 (agenda, application, checklist, minutes, no
 
 ## Cape May County
 
+### Cape May Point
+
+
+New documents since last digest: 53 (agenda, minutes, notice, resolution)
+
 ### Middle Township
 
 
 New documents since last digest: 134 (agenda, minutes)
 
+### Stone Harbor
+
+
+New documents since last digest: 1189 (agenda, minutes)
+
 ### West Wildwood
 
 
-New documents since last digest: 64 (application, minutes, ordinance, resolution)
+New documents since last digest: 455 (agenda, minutes)
+
+### Wildwood Crest
+
+
+New documents since last digest: 181 (agenda)
 
 ## Cumberland County
 
 ### Fairfield Township
 
+Upcoming meetings with posted agendas: 2026-12-01  
 
-New documents since last digest: 285 (agenda, minutes, notice, ordinance)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-01 | zoning | 2026-4 | ZD Properties |  |  | — |  |
+| 2026-12-01 | zoning | 2026-7 | March Carroll |  |  | — | Atty: Louis Rago |
+
+New documents since last digest: 290 (agenda, minutes, notice, ordinance)
 
 ### Hopewell Township
 
-Upcoming meetings with posted agendas: 2026-11-23  
+Upcoming meetings with posted agendas: 2026-11-30, 2026-12-01, 2026-12-02  
 
-New documents since last digest: 1094 (agenda, minutes)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-02 | zoning | LING1-646 |  |  |  | — |  |
+| 2026-12-02 | zoning | B46.06 L2 & 3 | • Request for extension of time (203 Penn View Block 46.06 | B46.06 L2 & 3 |  | extension |  |
+| 2026-12-02 | zoning | 26-03 |  |  |  | variance |  |
+
+New documents since last digest: 1100 (agenda, minutes)
 
 ### Maurice River Township
 
@@ -479,12 +584,12 @@ Upcoming meetings with posted agendas: 2026-12-03
 | 2026-12-03 | zoning | 13-2026Z |  |  |  | — | Atty: Justin White |
 | 2026-12-03 | zoning | B121 L1 |  | B121 L1 |  | use variance (d), bulk variance (c) |  |
 
-New documents since last digest: 399 (agenda)
+New documents since last digest: 415 (agenda)
 
 ### Stow Creek Township
 
 
-New documents since last digest: 57 (application, minutes, ordinance)
+New documents since last digest: 60 (application, minutes, notice, ordinance)
 
 ### Upper Deerfield Township
 
@@ -501,7 +606,7 @@ New documents since last digest: 1601 (agenda, minutes, resolution)
 ### Vineland
 
 
-New documents since last digest: 347 (agenda, application, fee_schedule, minutes, notice, ordinance, resolution, schedule, site_plan)
+New documents since last digest: 385 (agenda, application, fee_schedule, minutes, notice, ordinance, resolution, schedule, site_plan)
 
 ## Essex County
 
@@ -516,11 +621,28 @@ Upcoming meetings with posted agendas: 2026-12-03
 | 2026-12-03 | zoning | B1171 L10 |  | B1171 L10 |  | — |  |
 | 2026-12-03 | zoning | Application: seeking a D1 Use variance for drive t |  |  |  | use variance (d), bulk variance (c) |  |
 
+**Recent decisions / hearings**
+
+| Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-11-12 | zoning | TO12/17 | Williams to approve the request to adjourn the application to 12/17. The board |  | — | approved |  |
+| 2026-11-12 | zoning | B912 L1 | James Hwang |  | variance | heard |  |
+| 2026-11-12 | zoning | Application: seeking Class C variance relief for r |  | expansion of a non-conforming use | bulk variance (c) | heard |  |
+| 2026-11-12 | zoning | B824 L3 | Scott Covington | Board discussion included storage issue, lack of garage, small shed in disrepair, proposal to replace the shed, asphalt, retaining wall, side yard setback, building cover | variance | heard |  |
+| 2026-11-12 | zoning | B692 L24 | James and Jill McCabe | Board discussion included damaged one car garage, side and rear yard setbacks, lot coverage, building coverage, rebuild materials, stick build, prefab and dimensions | bulk variance (c) | heard |  |
+| 2026-11-12 | zoning | B817 L50 | Daniel Entenza | Board discussion included safety, security, swimming pool, dogs, private family space, 6 foot solid vinyl fence in the rear and side yards, front yard pavers, natural veg | bulk variance (c) | heard |  |
+| 2026-11-05 | zoning | B280 L10 and 11 | Integrity Holdings and Development |  | variance | heard |  |
+| 2026-11-05 | zoning | Application: seeking a D(1) Use variance for propo |  | Board discussion included revised site plans, revised landscaping plans, ADA compliant ramp, standalone ADA space, EV spaces, streetscape, sidewalk, grass buffer strip, t | use variance (d), bulk variance (c) | denied |  |
+| 2026-11-05 | zoning | B913 L12 | Brian and Nicole Chirlo | Board discussion included ground floor rear addition, lack of closet space, 10W X 12L proposed closet, master bedroom, rear door inside the closet, landing, stairs, numbe | bulk variance (c) | heard |  |
+| 2026-11-05 | zoning | B912 L1 | James Hwang | Board discussion included two family dwelling in a one family zone, driveway expansion, burden of proof, increasing the intensity, expansion of a non-conforming use, and | bulk variance (c) | heard |  |
+| 2026-11-05 | zoning | B282 L43 | Sean Egan | Board discussion included pool deck replacement, installation of pavers, walkway, multiple gazebos, bar shed, fence, impervious coverage, hot tub, sunroof, tennis court | bulk variance (c) | denied |  |
+| 2026-11-05 | zoning | B1265 L50 | Kyle Hallenbeck | Board discussion included walk in closet, bedroom, hallway to attic stairs, parking, 60 foot driveway, existing lack of garage, retaining existing ridge, not raising the | bulk variance (c) | heard |  |
+
 New documents since last digest: 834 (agenda, minutes)
 
 ### Caldwell
 
-Upcoming meetings with posted agendas: 2026-11-24, 2026-12-02  
+Upcoming meetings with posted agendas: 2026-12-02  
 
 **Coming up**
 
@@ -530,7 +652,12 @@ Upcoming meetings with posted agendas: 2026-11-24, 2026-12-02
 | 2026-12-02 | zoning | Z26-006 |  |  |  | — |  |
 | 2026-12-02 | zoning | Z26-007 |  |  |  | — |  |
 
-New documents since last digest: 1037 (agenda, minutes)
+New documents since last digest: 1040 (agenda, minutes)
+
+### Cedar Grove
+
+
+New documents since last digest: 384 (agenda, notice, resolution)
 
 ### East Orange
 
@@ -539,62 +666,49 @@ New documents since last digest: 495 (agenda, ordinance)
 
 ### Fairfield
 
+Upcoming meetings with posted agendas: 2026-12-01  
 
-New documents since last digest: 285 (agenda, minutes, notice, ordinance)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-01 | zoning | 2026-4 | ZD Properties |  |  | — |  |
+| 2026-12-01 | zoning | 2026-7 | March Carroll |  |  | — | Atty: Louis Rago |
+
+New documents since last digest: 290 (agenda, minutes, notice, ordinance)
 
 ### Livingston
 
-Upcoming meetings with posted agendas: 2026-11-24  
 
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-24 | zoning | 2026-29 |  27 Cornell Drive; Application No. 2026-29-V |  |  | — |  |
-| 2026-11-24 | zoning | 2026-37 |  3 Tiffany Drive; Application No. 2026-37-V |  |  | — |  |
-| 2026-11-24 | zoning | 2026-66 |  52 Lexington Drive; Application No. 2026-66-V |  |  | — |  |
-| 2026-11-24 | zoning | 2026-32 |  29 Oakwood Avenue; Application No. 2026-32-V |  |  | — |  |
-| 2026-11-24 | zoning | 2026-64 |  42 Cobblewood Road; Application No. 2026-64-V |  |  | — |  |
-| 2026-11-24 | zoning | 2026-61 |  518 West Mount Pleasant Avenue; Application No. 2026-61-PFSP-UV |  |  | — |  |
-| 2026-11-24 | zoning | B5100 L52 |  | B5100 L52 |  | variance |  |
-| 2026-11-24 | zoning | 2026-72 |  |  | 39.8% proposed | variance |  |
-| 2026-11-24 | zoning | B1005 L7 |  | B1005 L7 |  | variance |  |
-| 2026-11-24 | zoning | 2026-79 |  |  | 3,795 sf proposed | variance |  |
-| 2026-11-24 | zoning | B6101 L20 |  | B6101 L20 |  | variance |  |
-| 2026-11-24 | zoning | 2026-27 |  |  | 46.91' proposed (to deck) | variance |  |
-| 2026-11-24 | zoning | B7300 L49 |  | B7300 L49 |  | variance |  |
-| 2026-11-24 | zoning | 2026-68 |  |  | 61.19' proposed | variance |  |
-| 2026-11-24 | zoning | B4602 L16 |  | B4602 L16 |  | variance |  |
-| 2026-11-24 | zoning | 2026-70 |  |  | 35.26% proposed | variance |  |
-| 2026-11-24 | zoning | B1507 L33 |  | B1507 L33 |  | variance |  |
-| 2026-11-24 | zoning | 2026-74 |  |  | 39.8% proposed | variance |  |
-| 2026-11-24 | zoning | B4304 L1 |  | B4304 L1 |  | variance |  |
-| 2026-11-24 | zoning | 2026-71 |  |  | 12.5% proposed | variance |  |
-
-New documents since last digest: 741 (agenda)
+New documents since last digest: 742 (agenda)
 
 ### Millburn
 
-
-New documents since last digest: 797 (agenda, application, review_letter, site_plan)
-
-### Newark
-
-Upcoming meetings with posted agendas: 2026-11-23  
-
-New documents since last digest: 20 (agenda, application, notice, ordinance, schedule, site_plan)
-
-### North Caldwell
-
-Upcoming meetings with posted agendas: 2026-11-24  
+Upcoming meetings with posted agendas: 2026-12-01, 2026-12-02, 2026-12-10  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-24 | zoning | B1508 L1 | Tax Lien | B1508 L1 | B. Resolution R-177-2026 A Resolution Amending Resolution R-141-2026 Regarding the Award of a Professional Services Contract between the Borough of North Caldwell and Pet | — |  |
+| 2026-12-02 | planning | 26-006 | • App #26-006, JFK-SH Phase II LLC, Upton | B5303 L4 |  | preliminary & final major site plan |  |
+| 2026-12-02 | planning | 26-009 | Stronger Together LLC, Burn Boot Camp | B1904 L20. |  | preliminary & final major site plan, bulk variance (c) |  |
+| 2026-12-02 | planning | 26-008 | Millburn Warehouse LLC | B1004 L3. | App #26-008, Millburn Warehouse LLC – 50-56 East Willow Street | preliminary & final major site plan, bulk variance (c) |  |
+| 2026-12-10 | zoning | B2202 L12 | Approval of Application #656 | B2202 L12 | construct a rear addition, new covered front entrance portico with columns, replace first floor windows and doors, construct rear balcony, and other associated exterior s | — |  |
+| 2026-12-10 | zoning | B302 L15 | 80 Cedar St.; Block #302 | B302 L15 | construct rear/side house addition, a garage/accessory building alteration, deck, patio, pool, and other associated exterior site improvements | — |  |
+| 2026-12-10 | zoning | B201 L17 | 171 Sagamore Road; Block #201; Lot 17 Non-Contributing Property; Wyoming | B201 L17 | Neighborhood House Nursey School Designation Report | — |  |
+| 2026-12-10 | zoning | HPC Application Proposed Updates for 2027; Present | HPC Application Proposed Updates for 2027; Presentation by Barton Ross |  | HPC Application Proposed Updates for 2027 | — |  |
 
-New documents since last digest: 232 (agenda, minutes, notice)
+New documents since last digest: 829 (agenda, application, resolution, review_letter, site_plan)
+
+### Newark
+
+
+New documents since last digest: 23 (agenda, application, notice, ordinance, schedule, site_plan)
+
+### North Caldwell
+
+
+New documents since last digest: 235 (agenda, minutes, notice)
 
 ### Orange
 
@@ -608,51 +722,29 @@ New documents since last digest: 251 (agenda, minutes)
 
 ### Verona
 
-
-New documents since last digest: 664 (agenda, application, minutes, resolution, site_plan)
-
-### West Orange
-
-Upcoming meetings with posted agendas: 2026-11-23  
+Upcoming meetings with posted agendas: 2026-12-03  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | planning | PB-25-03 | Authorizing Return of Escrow |  | 7-21.1 Multi-Way Stops Redwood School Area.pdf 3002-26 Multi Way Stop Analysis - Woodland Ave Redwood Ave.pdf 5.V. 3003-26 Documents: 3003-26 Amend Ch | — |  |
-| 2026-11-23 | planning | j. 317-26 Resolution Authorizing the Release of Es |  |  |  | final major site plan, amended site plan, bulk variance (c) |  |
-| 2026-11-23 | planning | B113 L262, 264 | AFFORDABLE HOUSING (AH-1) DISTRICT AT BLOCK 113, LOTS 262, 264, AND 308 TO | B113 L262, 264; B171 L12 | Professional Traffic Engineers have investigated the intersections in the Redwood School vicinity and found that these two intersections warrant the installation of Multi | — |  |
-| 2026-11-23 | planning | PB-24-01 | 7970 |  |  | — |  |
-| 2026-11-23 | planning | ZB-26-03 | 8220 |  |  | — |  |
-| 2026-11-23 | planning | B18 L59 | 01 RAYMOND LAWS-LOCICERO 61.91 BLOCK 18 LOT 59 RF OVERPAYMENT 12/31/2025 00/00/0000 | B18 L59 |  | — |  |
-| 2026-11-23 | planning | LS11/13/2026 | 92 ATLANTIC AMBULANCE CORP 660.12 Invoice No. 0008 October ALS Calls 11/13/2026 00/00/0000 |  |  | — |  |
-| 2026-11-23 | planning | LS11/10/2026 | 80 BARNABAS HEALTH, INC. 5,512.46 #0015 October ALS Calls 11/10/2026 00/00/0000 |  | 5,512.46 #0015 October ALS Calls 11/10/2026 00/00/0000 Total: BUDGET MEDICAL TRANSPORT BILLING SERV 6,172.58 91-2010-00-9903- - BUDGET FICA O/E 91-2010-00-9903-080 - FICA | — |  |
-| 2026-11-23 | planning | 2339-004 |  |  | FOR TAX TITLE LIENS 98,770.55 Fund Total: 91 2,795,731.12 https://portal.munidex.info/prod/westorange-nj-0722/do?0QMRfGlluNgI6t7v0MZqrzxN5mGKEYulgTlYNCYiScgpUG4a5cVk/mT55 | use variance (d) |  |
-| 2026-11-23 | planning | B171.05 L4 | such term or provision to persons or | B171.05 L4 | BE IT FURTHER, RESOLVED, that a copy of this Resolution shall be made available in the Clerk's office in accordance with applicable law | final major site plan, amended site plan, bulk variance (c) |  |
-| 2026-11-23 | planning | B152.02 L186 |  | B152.02 L186; B169 L19 and 19.01; B106 L20.02; B89 L1.01, 3, 4, 5, 6, 10, 12, 14, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34 and 41.01 |  | — |  |
-| 2026-11-23 | planning | B171.03 L17 |  | B171.03 L17; B155 L40.04; B113 L262, 264 | Apartment units offer, at a minimum, one unfurnished room, a private bathroom, a kitchenette, and a lockable door on the unit entrance | — |  |
-| 2026-11-23 | planning | All site plan applications in the AH-1 District sh | All site plan applications in the AH-1 District shall comply with the standards outlined in §25 |  | All site plan applications in the AH-1 District shall comply with the standards outlined in §25- 51.16, "Sustainable Building and Design Standards" of the Township Ordina | site plan |  |
-| 2026-11-23 | planning | B171 L12 | COMMUNITY DISTRICT (CCRC) AT BLOCK 171 LOT 12 AND TO ESTABLISH STANDARDS AND | B171 L12 | November 10, 2025, which proposes a CCRC District at 1155 Pleasant Valley Way (Block 171 Lot 12), as one of the compliance components proposed to achieve Compliance Certi | — |  |
-| 2026-11-23 | planning | Sustainability | Sustainability |  | Construction shall include green or recycled building materials for majority of floorings, paint, coatings, and ceiling finishes | subdivision, interpretation, concept / informal review |  |
-| 2026-11-23 | planning | Along with the application, residents must submit  | Along with the application, residents must submit proof of a valid New Jersey driver |  |  | interpretation |  |
-| 2026-11-23 | planning | a. Application for the establishment of and renewa |  |  |  | use variance (d) |  |
-| 2026-11-23 | planning | If a renewal application is not submitted within n | If a renewal application is not submitted within ninety (90) days of expiration it shall be |  | Parking Lots Parking Space 1 No. 42 and No. 51 2 No. 48 and No. 49 4 No. 14 and No. 15 5 No. 1 and No. 12 6 [Added 4-8-2025 by Ord. No. First 2 stalls on the east side of | — |  |
+| 2026-12-03 | planning | 2026-07 | ; 599 Bloomfield Avenue Block 1806 | B1806 L15. |  | — |  |
+| 2026-12-03 | planning | 2026-02 |  | B701 L3. | redevelop the site by demolishing the existing structures and constructing a new four- story mixed-use building The proposed development will include approximately 1,400 | — |  |
 
-New documents since last digest: 353 (agenda, notice, ordinance)
+New documents since last digest: 683 (agenda, application, minutes, site_plan)
+
+### West Orange
+
+Upcoming meetings with posted agendas: 2026-11-30  
+
+New documents since last digest: 362 (agenda, notice, ordinance)
 
 ## Gloucester County
 
 ### Clayton
 
-Upcoming meetings with posted agendas: 2026-11-23  
 
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-23 | combined | B1904 L146 & 16 | A Bulk Variance, & Waivers for Block 1904 | B1904 L146 & 16 |  | bulk variance (c) |  |
-
-New documents since last digest: 1320 (agenda, minutes, resolution)
+New documents since last digest: 1322 (agenda, minutes, resolution)
 
 ### Glassboro
 
@@ -662,12 +754,12 @@ New documents since last digest: 34 (agenda, application, checklist, minutes, no
 ### Monroe Township
 
 
-New documents since last digest: 789 (agenda, minutes)
+New documents since last digest: 805 (agenda, minutes)
 
 ### South Harrison Township
 
 
-New documents since last digest: 28 (agenda, application, notice, ordinance, resolution, site_plan)
+New documents since last digest: 44 (agenda, application, notice, ordinance, resolution, site_plan)
 
 ### Westville
 
@@ -678,7 +770,12 @@ New documents since last digest: 28 (agenda, application, notice, ordinance, res
 |---|---|---|---|---|---|---|---|
 | 2026-12-31 | combined | Resolution No. 2026-02 |  |  | — | memorialized |  |
 
-New documents since last digest: 86 (agenda, minutes, notice, resolution)
+New documents since last digest: 871 (agenda, minutes, notice, resolution)
+
+### Woodbury
+
+
+New documents since last digest: 134 (agenda, minutes, notice, resolution)
 
 ## Hudson County
 
@@ -695,14 +792,24 @@ New documents since last digest: 468 (agenda, minutes)
 ### West New York
 
 
-New documents since last digest: 269 (agenda, minutes, notice)
+New documents since last digest: 274 (agenda, minutes, notice)
 
 ## Hunterdon County
 
 ### Califon
 
 
-New documents since last digest: 109 (agenda, minutes, notice)
+New documents since last digest: 115 (agenda, minutes, notice)
+
+### Clinton Town
+
+
+New documents since last digest: 245 (agenda, minutes)
+
+### Clinton Township
+
+
+New documents since last digest: 245 (agenda, minutes)
 
 ### Delaware Township
 
@@ -732,7 +839,7 @@ New documents since last digest: 4 (notice, resolution)
 ### West Amwell Township
 
 
-New documents since last digest: 109 (agenda, minutes, notice)
+New documents since last digest: 213 (agenda, minutes, notice, ordinance)
 
 ## Mercer County
 
@@ -743,14 +850,32 @@ New documents since last digest: 25 (agenda, application, minutes, notice, ordin
 
 ### Hopewell Township
 
-Upcoming meetings with posted agendas: 2026-11-23  
+Upcoming meetings with posted agendas: 2026-11-30, 2026-12-01, 2026-12-02  
 
-New documents since last digest: 1094 (agenda, minutes)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-02 | zoning | LING1-646 |  |  |  | — |  |
+| 2026-12-02 | zoning | B46.06 L2 & 3 | • Request for extension of time (203 Penn View Block 46.06 | B46.06 L2 & 3 |  | extension |  |
+| 2026-12-02 | zoning | 26-03 |  |  |  | variance |  |
+
+New documents since last digest: 1100 (agenda, minutes)
 
 ### Princeton
 
+Upcoming meetings with posted agendas: 2026-12-03  
 
-New documents since last digest: 1070 (agenda, minutes, notice)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-03 | planning | ROVAL245-247 | Nassau, LLC | B48.01 L5 |  | — |  |
+| 2026-12-03 | planning | P2626-741P |  |  |  | — |  |
+| 2026-12-03 | planning | OF38-42 | Witherspoon Holdings, LLC | B20.01 L87 |  | preliminary & final major site plan, variance |  |
+| 2026-12-03 | planning | P2626-740P |  |  |  | — |  |
+
+New documents since last digest: 1073 (agenda, minutes, notice)
 
 ### Robbinsville Township
 
@@ -784,16 +909,24 @@ New documents since last digest: 42 (agenda, application, minutes, notice, ordin
 
 ### Cranbury
 
-Upcoming meetings with posted agendas: 2026-11-23  
+Upcoming meetings with posted agendas: 2026-12-02  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | zoning | B20.11 L13 | Overpaid Sewer | B20.11 L13 |  | — |  |
-| 2026-11-23 | zoning | B22 L6 | Overpaid Taxes (Block 22 | B22 L6; B999 L1 |  | — |  |
+| 2026-12-02 | zoning | ZBA424-26 | *ZBA424-26 Hiten Makwana | B20.05 L16 |  | bulk variance (c) |  |
+| 2026-12-02 | zoning | ZBA421-26 | *ZBA421-26 PRC Development Co | B21.03 L10.06 |  | bulk variance (c) |  |
+| 2026-12-02 | zoning | ZBA425-26 | *ZBA425-26 Statewide Facilities LLC | B9 L5 |  | preliminary & final major site plan, use variance (d), bulk variance (c) |  |
 
-New documents since last digest: 333 (agenda, minutes, notice)
+**Recent decisions / hearings**
+
+| Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-11-09 | zoning | B20 L10.79 | VETERAN, AT BLOCK 20 LOT 10.79 FOR TAX YEAR 2026 AND THEREAFTER AND REFUNDING |  | — | approved |  |
+| 2026-11-09 | zoning | B20 L10.79 | on real property located at 4 Hagerty Lane, Cranbury, NJ Block 20 Lot 10.79; and | NOW THEREFORE, BE IT FURTHER RESOLVED, a certified copy of this resolution shall be forwarded to the Tax Collector, Tax Assessor and Chief Financial Officer of the Townsh | — | approved |  |
+
+New documents since last digest: 340 (agenda, minutes, notice)
 
 ### Dunellen
 
@@ -802,21 +935,29 @@ New documents since last digest: 10 (agenda, minutes, notice, resolution, site_p
 
 ### East Brunswick
 
-Upcoming meetings with posted agendas: 2026-12-23  
+Upcoming meetings with posted agendas: 2026-12-03, 2026-12-23  
 
-New documents since last digest: 801 (agenda, minutes)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-03 | zoning | Z-26-11 | Pierre | B750 L17 |  | — |  |
+| 2026-12-03 | zoning | Z-26-22 | Kidzwonderworld Corp | B319 L33.01 |  | — |  |
+| 2026-12-03 | zoning | Z-20-18 | Mughal | B150.01 L2 |  | — |  |
+| 2026-12-03 | zoning | Z-26-23 | Goldberg | B308.05 L14 |  | — |  |
+| 2026-12-03 | zoning | Z-26-25 | SBA Properties, Inc | B55.02 L20 |  | site plan, use variance (d) |  |
+
+New documents since last digest: 802 (agenda, minutes)
 
 ### Edison
 
-Upcoming meetings with posted agendas: 2026-11-23  
 
-New documents since last digest: 240 (agenda, notice)
+New documents since last digest: 242 (agenda, notice)
 
 ### Helmetta
 
-Upcoming meetings with posted agendas: 2026-11-25  
 
-New documents since last digest: 19 (agenda, minutes, notice, ordinance, resolution)
+New documents since last digest: 22 (agenda, minutes, notice, ordinance, resolution)
 
 ### Metuchen
 
@@ -836,49 +977,38 @@ New documents since last digest: 48 (application, checklist, fee_schedule, minut
 
 ### North Brunswick
 
-Upcoming meetings with posted agendas: 2026-11-23, 2026-11-30  
+Upcoming meetings with posted agendas: 2026-11-30  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | zoning | B140.01 L6.0402 |  | B140.01 L6.0402; B90 L17-22, 23.01, 23.02 | NTE $93,587.00 | — | Atty: Hritz Ronald Gordon |
-| 2026-11-23 | zoning | B90 L17-22 |  | B90 L17-22 | NTE $36,192.00 | — |  |
-| 2026-11-23 | zoning | B90 L17-22, 23.01, 23.02 | At The Corner Of Livingston Avenue And How Lane Known As Block 90 Lots 17-22, 23.01 | B90 L17-22, 23.01, 23.02 | WHEREAS, Township officials have requested Artheon, Inc. to provide professional services associated with construction administration, inspection, contract administration | — | Atty: Hritz Ronald Gordon; Planner: John Barree (MJ Planning, LLP) |
-| 2026-11-23 | zoning | 2027-2028P |  |  | construction of the new fueling facility, and CME Associates subsequently recommended consideration of the lowest bid submitted by C3 Technologies in the amount of $1,977 | — | Eng: Professional Services Agreement (CME Associates); Atty: Gallimore Ronald Gordon |
-| 2026-11-23 | zoning | B224 L13.02 | WHEREAS, the existing fueling facility, identified as Block 224 | B224 L13.02 | WHEREAS, the proposal further excludes permit fees, NJDEP regulatory and annual remediation fees, additional environmental investigation or remediation beyond the propose | — |  |
-| 2026-11-23 | zoning | That if any section paragraph, subdivision, clause | That if any section paragraph, subdivision, clause, sentence, phrase, or provision |  | WHEREAS, Pilot Fiber proposes to place its telecommunication facilities aerially on utility poles or in underground conduit in the Public Rights-of-Way within the Townshi | subdivision, interpretation |  |
+| 2026-11-30 | planning | B140.01 L6.0402 | ▪ Status | B140.01 L6.0402 |  | — | Atty: Hritz Ronald Gordon |
 | 2026-11-30 | planning | B90 L17, 18, 19, 20, 21, 22, 23.01, 23.02 | ▪ Status | B90 L17, 18, 19, 20, 21, 22, 23.01, 23.02 |  | — |  |
 
-New documents since last digest: 211 (agenda, minutes)
+New documents since last digest: 212 (agenda, minutes)
 
 ### Plainsboro Township
 
-Upcoming meetings with posted agendas: 2026-11-23, 2026-12-02, 2026-12-15  
-
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-23 | zoning | P16-12 | Release of Performance Bond and Accepting Maintenance Bond |  | Library Board of Trustees (School Rep) – 1 yr | — |  |
+Upcoming meetings with posted agendas: 2026-12-02, 2026-12-15  
 
 New documents since last digest: 336 (agenda, minutes)
 
 ### Sayreville
 
-Upcoming meetings with posted agendas: 2026-11-24  
+Upcoming meetings with posted agendas: 2026-12-02  
 
-New documents since last digest: 62 (agenda, application)
+New documents since last digest: 87 (agenda)
 
 ### South River
 
 
-New documents since last digest: 389 (agenda, minutes)
+New documents since last digest: 510 (agenda, minutes)
 
 ### Spotswood
 
 
-New documents since last digest: 26 (agenda, application, fee_schedule, minutes, notice, ordinance, site_plan)
+New documents since last digest: 32 (agenda, application, checklist, fee_schedule, minutes, notice, ordinance, site_plan)
 
 ### Woodbridge Township
 
@@ -915,39 +1045,57 @@ New documents since last digest: 267 (agenda, minutes)
 
 ### Asbury Park
 
+Upcoming meetings with posted agendas: 2026-11-30  
 
-New documents since last digest: 1107 (agenda, application, minutes, resolution, review_letter)
+New documents since last digest: 1113 (agenda, application, minutes, notice, review_letter)
+
+### Bradley Beach
+
+
+New documents since last digest: 656 (agenda, application, minutes, notice, ordinance, site_plan)
 
 ### Eatontown
 
 
-New documents since last digest: 806 (agenda, minutes, notice)
+New documents since last digest: 807 (agenda, minutes, notice)
 
 ### Englishtown
 
+Upcoming meetings with posted agendas: 2026-12-15  
 
-New documents since last digest: 25 (agenda, application, notice, resolution, schedule)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-15 | combined | B5 L6 |  | B5 L6; B14 L8 |  | major subdivision, use variance (d), extension |  |
+| 2026-12-15 | combined | B14 L8 |  | B14 L8 |  | use variance (d) |  |
+| 2026-12-15 | combined | B12 L1 |  | B12 L1 |  | — |  |
+
+New documents since last digest: 382 (agenda, minutes, notice, ordinance, resolution, schedule, site_plan)
 
 ### Fair Haven
 
 
-New documents since last digest: 58 (agenda, application, minutes, notice, ordinance, resolution, schedule, site_plan)
+New documents since last digest: 81 (agenda, application, minutes, notice, ordinance, resolution, schedule, site_plan)
 
 ### Farmingdale
 
 
-New documents since last digest: 541 (agenda, application, minutes, notice, ordinance, site_plan)
+New documents since last digest: 543 (agenda, application, minutes, notice, ordinance, site_plan)
 
 ### Freehold Borough
 
-Upcoming meetings with posted agendas: 2026-11-24, 2026-11-25, 2026-12-09, 2026-12-16  
+Upcoming meetings with posted agendas: 2026-12-03, 2026-12-09, 2026-12-16  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-24 | planning | B80 L3 |  | B80 L3 | R-26-303 Resolution Authorizing the Township of Freehold through the Freehold Township Police Department, to Participate in the Defense Logistics Agency, Law Enforcement | — |  |
-| 2026-11-24 | planning | B86.182 L54.05 |  | B86.182 L54.05 | The purpose of the Highway Mixed Use Development Zone is to | — |  |
+| 2026-12-03 | planning | B105 L27 & 28 |  | B105 L27 & 28 |  | preliminary & final major site plan, variance |  |
+| 2026-12-03 | planning | B72.11 L1.05 & 1.06 |  | B72.11 L1.05 & 1.06 | Variance relief was approved for: 1) exceeding maximum building height of 38.5 ft, when 35 ft is permitted; and, 2) grading and clearing within the Scenic Corridor requir | preliminary & final major site plan, bulk variance (c), extension |  |
+| 2026-12-03 | planning | B28.13 L7.03 |  | B28.13 L7.03 | permit the distribution of swimming pools and spa vacuums business/use at this property, of which is not a permitted use in the LTW-40 zone | site plan, minor subdivision, extension, variance |  |
+| 2026-12-03 | planning | B93.02 L35 |  | B93.02 L35 | Bulk variance relief sought for deficient lot area of 20,740 sf, when 25,000 sf is required | subdivision, bulk variance (c), extension |  |
+| 2026-12-03 | planning | B70.05 L10 | 05 Lot 10 | B70.05 L10 | Rvsd: 11/23/2026 2 Planning Board Agenda December 3, 2026 DISCUSSION:  Recommendation(s) from the Technical Review Committee  Old/New Business  Adjournment Rvsd: 11/23 | appeal of zoning officer |  |
 
 **Recent decisions / hearings**
 
@@ -955,18 +1103,21 @@ Upcoming meetings with posted agendas: 2026-11-24, 2026-11-25, 2026-12-09, 2026-
 |---|---|---|---|---|---|---|---|
 | 2026-11-09 | planning | B6 L24.01 & 25-257-259 |  | While the Commission would still prefer to see curbing installed along Throckmorton Street, it understands that this is a Monmouth County decision and that curbing is not | final major site plan, final major subdivision | heard |  |
 
-New documents since last digest: 495 (agenda, minutes)
+New documents since last digest: 496 (agenda, minutes)
 
 ### Freehold Township
 
-Upcoming meetings with posted agendas: 2026-11-24, 2026-11-25, 2026-12-09, 2026-12-16  
+Upcoming meetings with posted agendas: 2026-12-03, 2026-12-09, 2026-12-16  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-24 | planning | B80 L3 |  | B80 L3 | R-26-303 Resolution Authorizing the Township of Freehold through the Freehold Township Police Department, to Participate in the Defense Logistics Agency, Law Enforcement | — |  |
-| 2026-11-24 | planning | B86.182 L54.05 |  | B86.182 L54.05 | The purpose of the Highway Mixed Use Development Zone is to | — |  |
+| 2026-12-03 | planning | B105 L27 & 28 |  | B105 L27 & 28 |  | preliminary & final major site plan, variance |  |
+| 2026-12-03 | planning | B72.11 L1.05 & 1.06 |  | B72.11 L1.05 & 1.06 | Variance relief was approved for: 1) exceeding maximum building height of 38.5 ft, when 35 ft is permitted; and, 2) grading and clearing within the Scenic Corridor requir | preliminary & final major site plan, bulk variance (c), extension |  |
+| 2026-12-03 | planning | B28.13 L7.03 |  | B28.13 L7.03 | permit the distribution of swimming pools and spa vacuums business/use at this property, of which is not a permitted use in the LTW-40 zone | site plan, minor subdivision, extension, variance |  |
+| 2026-12-03 | planning | B93.02 L35 |  | B93.02 L35 | Bulk variance relief sought for deficient lot area of 20,740 sf, when 25,000 sf is required | subdivision, bulk variance (c), extension |  |
+| 2026-12-03 | planning | B70.05 L10 | 05 Lot 10 | B70.05 L10 | Rvsd: 11/23/2026 2 Planning Board Agenda December 3, 2026 DISCUSSION:  Recommendation(s) from the Technical Review Committee  Old/New Business  Adjournment Rvsd: 11/23 | appeal of zoning officer |  |
 
 **Recent decisions / hearings**
 
@@ -974,12 +1125,12 @@ Upcoming meetings with posted agendas: 2026-11-24, 2026-11-25, 2026-12-09, 2026-
 |---|---|---|---|---|---|---|---|
 | 2026-11-09 | planning | B6 L24.01 & 25-257-259 |  | While the Commission would still prefer to see curbing installed along Throckmorton Street, it understands that this is a Monmouth County decision and that curbing is not | final major site plan, final major subdivision | heard |  |
 
-New documents since last digest: 495 (agenda, minutes)
+New documents since last digest: 496 (agenda, minutes)
 
 ### Hazlet
 
 
-New documents since last digest: 422 (agenda, minutes, site_plan)
+New documents since last digest: 499 (agenda, minutes)
 
 ### Highlands
 
@@ -991,48 +1142,29 @@ New documents since last digest: 422 (agenda, minutes, site_plan)
 | 2026-12-31 | combined | Current Resolution |  |  | — | approved |  |
 | 2026-11-23 | combined | L732-559 |  |  | — | heard |  |
 
-New documents since last digest: 76 (agenda, application, minutes, notice, ordinance, resolution, site_plan)
+New documents since last digest: 79 (agenda, application, minutes, notice, ordinance, resolution)
 
 ### Holmdel
 
-Upcoming meetings with posted agendas: 2026-11-24  
+Upcoming meetings with posted agendas: 2026-12-02  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-24 | zoning | B51 L6 | (JCP&L) Over A Portion of Block 51 | B51 L6 | NOW, THEREFORE, BE IT RESOLVED by the Mayor and Township Committee of the Township of Holmdel that the claims listed below on the Schedule of Bills Payable on November 24 | — |  |
-| 2026-11-24 | zoning | 26-20P | PROFESIONAL SRVS- 23 TAKOLUSA 796.25 ENGR-26-20 P Nicosia for Aquino R 11/16/26 11/17/26 26-201 N |  |  | — |  |
-| 2026-11-24 | zoning | 26-19P | PROFESSIONAL SRVS- 1 DELWOOD 700.00 ENGR-26-19 P Celenti R 11/16/26 11/17/26 26-200 N Page |  |  | — |  |
-| 2026-11-24 | zoning | 26-16P | PROFESIONAL SRVS- 16 SWEETBRIA 1,137.50 ENGR-26-16 P Johnson R 11/16/26 11/17/26 26-195 N |  |  | — |  |
-| 2026-11-24 | zoning | 26-18P | PROFESSIONAL SRVS- 54 MECAMPBE 795.00 ENGR-26-18 P Elite for Cosmos R 11/16/26 11/17/26 26-196 N |  |  | — |  |
-| 2026-11-24 | zoning | 26-15P | PROFESSIONAL SRVS- 123 ROUTE 901.25 ENGR-26-15 P Santonello R 11/16/26 11/17/26 26-198 N |  |  | — |  |
-| 2026-11-24 | zoning | 26-14P |  |  |  | — |  |
-| 2026-11-24 | zoning | 26-12P | PROFESIONAL SRVS- 7 RED COACH 1,196.25 ENGR-26-12 P Carmine Cafasso R 11/16/26 11/17/26 26-192 N |  |  | — |  |
-| 2026-11-24 | zoning | 26-11P | PROFESSIONAL SRVS- 153 EVERETT 982.50 ENGR-26-11 P Fregmen & Manzella R 11/16/26 11/17/26 26-191 N |  |  | — |  |
-| 2026-11-24 | zoning | 26-01P |  |  | 1 PROFESSIONAL SRVS- 3 FAIRMOUNT 348.75 ENGR-26-01 P Cummins Pools for Kania R 11/16/26 11/17/26 26-182 N 26-02898 11/16/26 PROFESIONAL SRVS- THISTLE LANE | — |  |
-| 2026-11-24 | zoning | 26-02P | PROFESIONAL SRVS- THISTLE LANE 448.75 ENGR-26-02 P Petrungaro R 11/16/26 11/20/26 26-181 N |  |  | — |  |
-| 2026-11-24 | zoning | 26-10P |  |  |  | — |  |
-| 2026-11-24 | zoning | 26-08P | PROFESIONAL SRVS- 14 INDIAN CR 116.25 ENGR-26-08 P Seeview Remodeling R 11/16/26 11/17/26 26-188 N |  |  | — |  |
-| 2026-11-24 | zoning | 26-05P |  |  |  | — |  |
-| 2026-11-24 | zoning | 26-07P |  |  |  | — |  |
-| 2026-11-24 | zoning | 26-04P |  |  | 1 PROFESIONAL SRVS- 23 SCHANK 476.25 ENGR-26-04 P Swim-Mor Pools for Lambrinos R 11/16/26 11/17/26 26-183 N 26-02904 11/16/26 PROFESIOAN SRVS-15 LUCARELLI | — |  |
-| 2026-11-24 | zoning | 26-06P | PROFESIOAN SRVS-15 LUCARELLI 348.75 ENGR-26-06 P Pool Doctors |  | 1 PROFESIOAN SRVS-15 LUCARELLI 348.75 ENGR-26-06 P Pool Doctors - Sterlacci R 11/16/26 11/20/26 26-185 N 26-02905 11/16/26 PROFESSIONAL SRVS- 13 OLD MILL | — |  |
-| 2026-11-24 | zoning | 26-09P | PROFESSIONAL SRVS- 13 OLD MILL 629.00 ENGR-26-09 P Lee Melehi R 11/16/26 11/20/26 26-189 N |  |  | use variance (d) | Eng: Gen'l. Services R 11/16/26 11/17/26 26 |
-| 2026-11-24 | zoning | ZB-2024-05 | PROFESIONAL SRVS- ST. MINA 828.75 ZB-2024-05 P St. Mina Church R 11/05/26 11/19/26 KMD519283 N |  | Services R 11/16/26 11/19/26 KMD519265 N Vendor Total: 45,528.81 TOSHI005 Toshiba American Business 26-02281 09/03/26 Town Hall/DPW Copier Maintenan B 3 Town Hall/DPW Cop | subdivision | Eng: Gen'l. Services R 11/16/26 11/19/26 KMD519270 N |
+| 2026-12-02 | zoning | B58.05 L22 | Item # (1) Resolution # 2026-11 for Marya Kotys | B58.05 L22 |  | bulk variance (c) |  |
+| 2026-12-02 | zoning | ZBA2023-10 | Item #1 ZBA 2023-10 Andrews Management Group, LLC, 125-127 Red Hill Road | B21 L4 & 4.01 | construct two (2) three-story medical office buildings in the R40A residential zone | use variance (d) |  |
 
-New documents since last digest: 772 (agenda, minutes)
+New documents since last digest: 776 (agenda, minutes)
 
 ### Howell
 
-Upcoming meetings with posted agendas: 2026-11-23, 2026-12-03  
+Upcoming meetings with posted agendas: 2026-12-03  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | zoning | BA14-09A | 3 / BENNETT ROAD ASSOCIATES, LLC |  |  | — |  |
-| 2026-11-23 | zoning | BA25-03 | / HANNA GROUP |  |  | — |  |
 | 2026-12-03 | planning | Lanes Mill investors | Lanes Mill investors |  | Application of Lanes Mill investors as applicant and owner proposes to | preliminary & final major site plan |  |
 | 2026-12-03 | planning | B28 L14.03 | premises known as Block 28 | B28 L14.03 | Document Distribution Sheet 1 | — |  |
 | 2026-12-03 | planning | Edward and Dorothy Morgan as Applicants and Owners | Edward and Dorothy Morgan as Applicants and Owners |  | Application of Edward and Dorothy Morgan as Applicants and Owners | preliminary & final major subdivision |  |
@@ -1067,62 +1199,50 @@ New documents since last digest: 7 (application, checklist, ordinance, resolutio
 ### Little Silver
 
 
-New documents since last digest: 159 (agenda, minutes, ordinance)
+New documents since last digest: 160 (agenda, minutes, ordinance)
 
 ### Loch Arbour
 
 
-New documents since last digest: 25 (agenda, minutes, notice, ordinance)
+New documents since last digest: 57 (agenda, minutes, notice, ordinance, schedule)
 
 ### Long Branch
 
-Upcoming meetings with posted agendas: 2026-11-23, 2026-11-24  
 
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-23 | combined | ZB25-06 |  |  |  | — |  |
-| 2026-11-23 | combined | ZB26-21 | Douglas Development Corporation Block |  | 22 residential units are proposed, multi-family use is not permitted in the C-3 Zone | preliminary & final major site plan, use variance (d), bulk variance (c) |  |
-| 2026-11-23 | combined | ZB25-25 | Barbosa Block |  |  | — |  |
-| 2026-11-23 | combined | ZB26-08 | Staiano Block |  | ZB 26-08 Staiano Block: 468 Lot: 13 472 Church Street Zone: R-3 | — |  |
-| 2026-11-23 | combined | ZB26-12 | Santana Block |  |  | — |  |
-| 2026-11-23 | combined | ZB26-16 | Sasson Block |  |  | — |  |
-
-New documents since last digest: 294 (agenda, notice)
+New documents since last digest: 296 (agenda, notice)
 
 ### Manalapan
 
 
-New documents since last digest: 1104 (agenda, minutes, notice, ordinance)
+New documents since last digest: 1105 (agenda, minutes, notice, ordinance)
 
 ### Middletown
 
-Upcoming meetings with posted agendas: 2026-11-23  
+Upcoming meetings with posted agendas: 2026-12-02  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | zoning | B782 L10 | Paul Chachko | B782 L10 | Documents: 2026 12 tech 1.pdf 2026-04-07 Pool Grading Plan.pdf BL782 L10 RUMSON (TOPO)-24x36 PSE.pdf Project Narrative.docx 26 Wigwam 111026.pdf 26 wigwam pavilion A-1.pd | use variance (d) | Eng: Shore Point Engineering, Patterson Surveying & Engineering, Director of Public Works; Atty: Works Greg Vella |
-| 2026-11-23 | zoning | B1039 L11.01 | Chrystine Raheb | B1039 L11.01 | Bulk "C" Variances for Lot & Building Coverage and patio setbacks | variance |  |
-| 2026-11-23 | zoning | B20 L7 | Bay Beach Realty | B20 L7 | Bulk "C" Variance for fence height and style in the front yard | variance |  |
-| 2026-11-23 | zoning | B895 L20 |  | B895 L20 | Documents: Narrative and Garage Specifications.pdf Survey.pdf Survey with Proposed Garage.pdf 88 Townsend 111026.pdf | variance |  |
+| 2026-12-02 | planning | B825 L55.01 |  | B825 L55.01 |  | use variance (d) |  |
+| 2026-12-02 | planning | B1045 L2, 3 And 4 | Amended RTH-10 Zone Standards For Block 1045 | B1045 L2, 3 And 4 | Master Plan Consistency Review Of Ordinance 2026-3548 Amending And Supplementing Ordinance 2026-3508 Establishing New Multifamily Townhouse Residential Zone (RTH-11) Gove | — |  |
+| 2026-12-02 | planning | B746 L2.02, 2.03, 20, 21, 22, 23, 24 | And 25 And Block 739 | B746 L2.02, 2.03, 20, 21, 22, 23, 24; B739 L1, 2.01, 2.02 And 2.03 |  | — |  |
+| 2026-12-02 | planning | B811 L37 | I. #2026-203 | B811 L37 |  | minor site plan, site plan waiver |  |
+| 2026-12-02 | planning | 4937-9916-9755V | HABCORE MIDDLETOWN |  |  | minor site plan |  |
+| 2026-12-02 | planning | 4905-4386-5563V |  |  |  | — |  |
+| 2026-12-02 | planning | 4914-3738-4155V | HABCORE |  |  | — |  |
+| 2026-12-02 | planning | 4899-4132-7579V | HABCORE MIDDLETOWN |  |  | — |  |
+| 2026-12-02 | planning | 4928-3723-2603V | HABCORE MIDDLETOWN |  |  | — |  |
+| 2026-12-02 | planning | B143 L13 | II. #2026-103 | B143 L13 |  | minor subdivision, variance |  |
+| 2026-12-02 | planning | B158 L1 | III. #2025-400 | B158 L1; B159 L3; B122 L122 | 10.III. #2025-400 – Milano Brothers Builders, LLC, Walada Avenue & Arlington Avenue, Block 158, Lot 1 | preliminary & final major subdivision, variance |  |
+| 2026-12-02 | planning | B1045 L2, 3 and 4 |  | B1045 L2, 3 and 4; B746 L2.02, 2.03, 20, 21, 22, 23, 24; B739 L1, 2.01, 2.02 and 2.03 | Master Plan Consistency Review of Ordinance 2026-3548 Amending and Supplementing Ordinance 2026-3508 Establishing New Multifamily Townhouse Residential Zone (RTH-11) Gove | — |  |
 
-New documents since last digest: 766 (agenda, minutes)
+New documents since last digest: 771 (agenda, minutes)
 
 ### Monmouth Beach
 
-Upcoming meetings with posted agendas: 2026-11-24  
 
-**Recent decisions / hearings**
-
-| Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-10-27 | planning | B52 L9 & 10 | and Lisa Stickle | minor subdivision and accessory detached garage with the variances | minor subdivision, bulk variance (c) | denied |  |
-| 2026-10-27 | planning | B49 L2 | time pertaining to previously granted relief. Sarah and Arthur Johnosn |  | — | approved |  |
-
-New documents since last digest: 74 (agenda, application, checklist, minutes, notice, ordinance, resolution, site_plan)
+New documents since last digest: 78 (agenda, application, checklist, minutes, notice, ordinance, resolution, site_plan)
 
 ### Neptune City
 
@@ -1140,25 +1260,30 @@ New documents since last digest: 74 (agenda, application, checklist, minutes, no
 | 2026-11-04 | zoning | ZB26/08 |  | permit the construction of an in-ground swimming pool as an accessory use to the existing single-family residence, and any additional variances deemed necessary by the Bo | use variance (d) | approved |  |
 | 2026-11-04 | zoning | ZB26/06 |  |  | — | carried | Atty: Christopher K. Koutsouris, ESQ |
 | 2026-11-04 | zoning | ZB26/11 |  | ZB26/11 119 Inskip Ave. – Niedenstein, Jake & Jessica – Block 287 – Lot 5 – Applicant is appealing the HPC decision for a Storage shed in the rear northeast corner of the | — | carried |  |
-| 2026-10-28 | planning | B611 L1, 38, 39, 40 and 41 | Amendment of the West Lake Avenue Redevelopment Plan for Block 611 |  | — | approved |  |
-| 2026-10-28 | planning | PB26/06 | IV. APPLICATIONS UNDER CONSIDERATION FOR THIS EVENING | With no further business before the Board, a motion to adjourn is offered by _Roslyn Hurt-Steverson_______ All in Favor PB Regular Meeting Agenda October 28, 2026 Page 2 | minor subdivision, variance | approved |  |
 
-New documents since last digest: 117 (agenda, minutes, notice, resolution)
+New documents since last digest: 118 (agenda, minutes, notice, resolution)
 
 ### Neptune Township
 
 
-New documents since last digest: 336 (application, fee_schedule, notice, ordinance, resolution, schedule, site_plan)
+New documents since last digest: 348 (application, fee_schedule, notice, ordinance, resolution, site_plan)
 
 ### Sea Girt
 
 
-New documents since last digest: 34 (agenda, application, minutes, notice, ordinance, resolution)
+New documents since last digest: 35 (agenda, application, minutes, notice, ordinance, resolution)
 
 ### Wall
 
+Upcoming meetings with posted agendas: 2026-12-02  
 
-New documents since last digest: 4343 (agenda, minutes)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-02 | zoning | New and | New and |  | construct a garage, driveway expansion, and storage shed Tentatively carried to March 17, 2027, with no additional noticing required | preliminary & final major site plan, use variance (d), bulk variance (c) |  |
+
+New documents since last digest: 4353 (agenda, minutes)
 
 ### West Long Branch
 
@@ -1170,7 +1295,7 @@ New documents since last digest: 222 (agenda, minutes)
 ### Chatham Township
 
 
-New documents since last digest: 85 (agenda, minutes, notice, ordinance, resolution)
+New documents since last digest: 85 (minutes, notice, ordinance, resolution)
 
 ### Denville
 
@@ -1190,13 +1315,12 @@ New documents since last digest: 20 (agenda, minutes, resolution)
 ### Lincoln Park
 
 
-New documents since last digest: 577 (agenda, minutes)
+New documents since last digest: 578 (agenda, minutes)
 
 ### Madison
 
-Upcoming meetings with posted agendas: 2026-11-23  
 
-New documents since last digest: 679 (agenda, minutes)
+New documents since last digest: 680 (agenda, minutes)
 
 ### Mendham Borough
 
@@ -1210,24 +1334,32 @@ New documents since last digest: 90 (agenda, minutes, notice, site_plan)
 
 ### Montville
 
-Upcoming meetings with posted agendas: 2026-11-23, 2026-12-02, 2026-12-10  
+Upcoming meetings with posted agendas: 2026-12-02, 2026-12-10  
 
-New documents since last digest: 1247 (agenda, minutes)
+New documents since last digest: 1248 (agenda, minutes)
 
 ### Morris Township
 
-Upcoming meetings with posted agendas: 2026-11-23  
+Upcoming meetings with posted agendas: 2026-12-01  
+
+New documents since last digest: 667 (agenda, minutes, review_letter, site_plan)
+
+### Mount Arlington
+
+Upcoming meetings with posted agendas: 2026-12-01  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | zoning | BA-18-22 | Timothy and Maria Clifford | B1001 L11, 222 |  | — |  |
-| 2026-11-23 | zoning | BA-29-25 | Guru Kirpa Properties, LLC | B2703 L4, 492 | demolish existing improvements and is seeking multiple principal use variances to construct a gas station, convenience store and apartment which are not permitted uses in | use variance (d), bulk variance (c) |  |
-| 2026-11-23 | zoning | BA-08-26 | Glow Beauty Group, LLC | B7301 L3, 18 | a conditional use variance, d(3), to operate an in-home professional office (a hair styling studio) | use variance (d), conditional use |  |
-| 2026-11-23 | zoning | BA-13-26 | Grace Butehorn | B9002 L4, 3 | construct an above-ground swimming pool | variance |  |
+| 2026-12-01 | combined | B49.02 L33 | 3 1 Block 49.02 Lot 33 Tax 3,486.47 6-01-55-900-018 Budget 133 1 | B49.02 L33 | Arlington Page No: 6 12:29 PM Check Register By Check Date Check # Check Date Vendor Reconciled/Void Ref Num PO # Item Description Amount Paid Charge Account Account Type | — |  |
+| 2026-12-01 | combined | B87 L6 | AUTHORIZING THE SALE OF PORTION OF BLOCK 87 | B87 L6 | If, when and as often as may occur that the Escrow is drawn down to or below $2,000.00 then upon the Borough's request, the Buyer shall immediately provide to the Borough | — |  |
+| 2026-12-01 | combined | B87 L1 | Arlington, Morris County, New Jersey, designated as Block 87 | B87 L1 | 3.3 Subdivision: The sale is subject to subdivision approval from the Borough Planning Board, and County Planning Board, if required, which subdivision shall subdivide an | subdivision, use variance (d) |  |
+| 2026-12-01 | combined | the cost of recording the Subdivision Deed(s), the | the cost of recording the Subdivision Deed(s), the transfer Deed, and related documents |  |  | subdivision |  |
+| 2026-12-01 | combined | Seller is a public body corporate and politic and  | Seller is a public body corporate and politic and a subdivision of the State of New |  | Seller is a public body corporate and politic and a subdivision of the State of New Jersey | subdivision |  |
+| 2026-12-01 | combined | B106 L4 | FOR PROPERTY KNOWN AS BLOCK 106 | B106 L4 |  | — |  |
 
-New documents since last digest: 662 (agenda, minutes, review_letter, site_plan)
+New documents since last digest: 454 (agenda, minutes, notice, resolution)
 
 ### Parsippany-Troy Hills
 
@@ -1236,65 +1368,49 @@ New documents since last digest: 8 (application, notice, resolution, review_lett
 
 ### Randolph
 
-Upcoming meetings with posted agendas: 2026-11-24  
 
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-24 | zoning | Endorsing an Application for a Treatment Works App | Endorsing an Application for a Treatment Works Approval for a Sanitary |  | R 266-26 Authorizing the Rejection and the Award of MCCPC Contract #53 (Fencing Materials & Installation) | — |  |
-
-New documents since last digest: 512 (agenda, minutes)
+New documents since last digest: 513 (agenda, minutes)
 
 ### Rockaway Township
 
-Upcoming meetings with posted agendas: 2026-11-24  
+Upcoming meetings with posted agendas: 2026-12-01  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-24 | zoning | B30301 L37 | POND ROAD BLOCK 30301 LOT 37 | B30301 L37 |  | — |  |
+| 2026-12-01 | zoning | B40203 L7 |  | B40203 L7 |  | variance |  |
+| 2026-12-01 | zoning | B40308 L19 | 8 Lot 19 | B40308 L19 |  | variance |  |
+| 2026-12-01 | zoning | B30405 L1 & 2 |  | B30405 L1 & 2 |  | — |  |
 
-New documents since last digest: 689 (agenda, minutes)
+New documents since last digest: 694 (agenda, minutes)
 
 ## Ocean County
 
 ### Barnegat Township
 
-Upcoming meetings with posted agendas: 2026-11-24  
 
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-24 | planning | PB26-06 |  |  |  | — |  |
-| 2026-11-24 | planning | B95.05 L2 |  | B95.05 L2 |  | site plan |  |
-| 2026-11-24 | planning | P-2026-17 | RESOLUTION NO. P-2026-17 MEMORIALIZING THE BOARD'S FINDINGS |  |  | — |  |
-| 2026-11-24 | planning | PB17-05 |  | B92 L18.02 |  | — |  |
-| 2026-11-24 | planning | P-2026-18 | APPROVAL OF VOUCHERS |  |  | — |  |
-
-New documents since last digest: 59 (agenda, application, notice, site_plan)
+New documents since last digest: 69 (agenda, application, notice, site_plan)
 
 ### Beachwood
 
 
-New documents since last digest: 375 (agenda, minutes, notice)
+New documents since last digest: 405 (agenda, minutes, notice)
 
 ### Berkeley Township
 
 
-New documents since last digest: 323 (agenda, minutes)
+New documents since last digest: 325 (agenda, minutes)
 
 ### Brick Township
 
 
-New documents since last digest: 832 (agenda, application, minutes, site_plan)
+New documents since last digest: 833 (agenda, application, minutes, site_plan)
 
 ### Harvey Cedars
 
 
-New documents since last digest: 258 (application, minutes, notice)
+New documents since last digest: 269 (application, minutes, notice)
 
 ### Jackson Township
 
@@ -1308,13 +1424,12 @@ Upcoming meetings with posted agendas: 2026-12-02, 2026-12-07, 2026-12-16
 | 2026-12-16 | combined | JPO JACKSON LP/GRAND HARMONY (AMENDED SITE PLAN 83 | JPO JACKSON LP/GRAND HARMONY (AMENDED SITE PLAN 837-3) |  |  | preliminary & final major site plan, amended site plan | Eng: PDS/BILL STEVENS |
 | 2026-12-16 | combined | TIFERES CHAIM INC. (USE VARIANCE 3551) | TIFERES CHAIM INC. (USE VARIANCE 3551) |  | A USE VARIANCE TO PERMIT DEVELOPMENT OF SINGLE FAMILY DWELLINGS AT A DENSITY HIGHER THAN 1 UNIT PER 3 ACRES TO CREATE 15 LOTS TO BE 13 SINGLE FAMILY DWELING LOTS AND 2 ST | preliminary & final major site plan, use variance (d) | Eng: HALER CONSULTING/ERIC HALPERT, PDS/ BILL STEVENS |
 
-New documents since last digest: 997 (agenda, minutes)
+New documents since last digest: 999 (agenda, minutes)
 
 ### Lacey Township
 
-Upcoming meetings with posted agendas: 2026-11-24  
 
-New documents since last digest: 138 (agenda, minutes)
+New documents since last digest: 139 (agenda, minutes)
 
 ### Lakewood Township
 
@@ -1324,7 +1439,7 @@ New documents since last digest: 26 (agenda, application, checklist, notice, ord
 ### Lavallette
 
 
-New documents since last digest: 242 (agenda, minutes)
+New documents since last digest: 275 (agenda, minutes, schedule)
 
 ### Manchester Township
 
@@ -1347,7 +1462,7 @@ New documents since last digest: 177 (agenda, minutes, notice)
 ### Plumsted
 
 
-New documents since last digest: 326 (agenda, application, minutes, notice)
+New documents since last digest: 330 (agenda, application, minutes, notice)
 
 ### Seaside Park
 
@@ -1357,50 +1472,54 @@ New documents since last digest: 73 (agenda, application, checklist, minutes, no
 ### Ship Bottom
 
 
-New documents since last digest: 66 (agenda, application, notice, review_letter, site_plan)
+New documents since last digest: 101 (agenda, application, notice, review_letter, site_plan)
+
+### Stafford Township
+
+
+New documents since last digest: 278 (agenda, application, minutes, review_letter, site_plan)
 
 ## Passaic County
 
 ### Bloomingdale
 
-Upcoming meetings with posted agendas: 2026-11-24, 2026-12-15  
+Upcoming meetings with posted agendas: 2026-12-15  
 
-New documents since last digest: 160 (agenda, minutes, notice)
+New documents since last digest: 163 (agenda, minutes, notice)
 
 ### Hawthorne
 
-Upcoming meetings with posted agendas: 2026-11-23  
 
 New documents since last digest: 200 (agenda, minutes)
 
 ### Passaic
 
 
-New documents since last digest: 600 (agenda, notice, resolution)
+New documents since last digest: 601 (agenda, notice, resolution)
 
 ### Paterson
 
-Upcoming meetings with posted agendas: 2026-11-23  
+Upcoming meetings with posted agendas: 2026-12-02  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | zoning | East 42nd Street, B8105 L3 (EPHD) | East 42nd Street, B8105 L3 (EPHD) |  | C. 36-38 Market Street, B4703 multiple lots, (GFHD) – planning review of new development for proposed mixed use, low-rise, multi-family apartment building project spannin | variance |  |
+| 2026-12-02 | planning | LING1-973-321 |  |  | Variances are requested for the following: lot area, as 5,000 square feet is required and 3,533 square feet is existing; lot width, as fifty (50) feet is required and 35 | site plan, minor subdivision, bulk variance (c) | Eng: Joseph Spa |
 
-New documents since last digest: 181 (agenda, application, minutes, notice, ordinance, schedule)
+New documents since last digest: 182 (agenda, application, minutes, notice, ordinance, schedule)
 
 ### Totowa
 
 
-New documents since last digest: 284 (agenda, notice)
+New documents since last digest: 304 (agenda, notice)
 
 ## Salem County
 
 ### Mannington Township
 
 
-New documents since last digest: 614 (agenda, minutes, ordinance)
+New documents since last digest: 616 (agenda, minutes, ordinance)
 
 ### Penns Grove
 
@@ -1409,7 +1528,6 @@ New documents since last digest: 441 (agenda, minutes, resolution)
 
 ### Pennsville Township
 
-Upcoming meetings with posted agendas: 2026-11-23  
 
 **Recent decisions / hearings**
 
@@ -1419,16 +1537,15 @@ Upcoming meetings with posted agendas: 2026-11-23
 | 2026-11-05 | planning | B1004 L4 | Tax Block 1004 | Construction Management / Inspection Services in Association with the Middle School Pedestrian Safety & Traffic Calming Project The Resolution was approved on a motion by | — | approved |  |
 | 2026-11-05 | planning | B2701 L32 | Union Lane, also known as Block 2701 | CREATE A CANNABIS OVERLAY ZONE (COZ) CONSISTING OF TWO SEPARATE OVERLAY DISTRICTS AND TO ALLOW CLASS 5 CANNABIS RETAIL SALES WITHIN THE CANNABIS OVERLAY DISTRICTS, and 2) | — | approved | Arch: RECREATIONAL CANNABIS ESTABLISHMENTS, CLA |
 
-New documents since last digest: 414 (agenda, minutes)
+New documents since last digest: 415 (agenda, minutes)
 
 ### Pilesgrove
 
 
-New documents since last digest: 94 (agenda, minutes)
+New documents since last digest: 95 (agenda, minutes)
 
 ### Quinton Township
 
-Upcoming meetings with posted agendas: 2026-11-24  
 
 New documents since last digest: 292 (agenda, minutes)
 
@@ -1442,7 +1559,7 @@ New documents since last digest: 292 (agenda, minutes)
 | 2027-12-31 | combined | R-13-2026 LU Alternate Member |  |  | — | heard |  |
 | 2026-12-31 | combined | R-27-2026 LU Alternate Member 3 |  |  | — | heard |  |
 
-New documents since last digest: 440 (agenda, minutes, notice, resolution)
+New documents since last digest: 449 (agenda, minutes, notice, resolution)
 
 ## Somerset County
 
@@ -1459,7 +1576,7 @@ New documents since last digest: 34 (agenda, application, notice, ordinance, res
 ### Bernardsville
 
 
-New documents since last digest: 11 (application, notice, ordinance, resolution, site_plan)
+New documents since last digest: 12 (application, notice, ordinance, resolution, site_plan)
 
 ### Bound Brook
 
@@ -1468,14 +1585,29 @@ New documents since last digest: 19 (agenda, application, minutes, ordinance, re
 
 ### Far Hills
 
-Upcoming meetings with posted agendas: 2026-11-23  
 
-New documents since last digest: 748 (agenda, minutes, notice)
+New documents since last digest: 750 (agenda, minutes, notice)
 
 ### Franklin Township
 
+Upcoming meetings with posted agendas: 2026-12-02, 2026-12-03  
 
-New documents since last digest: 17 (agenda, minutes)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-03 | zoning | B90 L3 | Hamilton Street, Somerset; Block 90 | B90 L3 |  | preliminary & final major site plan |  |
+| 2026-12-03 | zoning | B37.02 L46.03 | Middlebush Road, Somerset; Block 37.02 Lot 46.03 in zone A | B37.02 L46.03 |  | — | Planner: Tara Kenyon |
+| 2026-12-03 | zoning | ZBA-24-0001 | File # |  | Completed Electric Vehicle charging stations must be installed over a six-year period (1/3 at time completion of construction, 1/3 within 3 years of completion of constru | preliminary & final major site plan |  |
+| 2026-12-03 | zoning | ZBA-19-0004 | (Docket ZBA-19-00040) for construction of a 21,083 square feet house of worship. By resolution |  | 1 Page 5 of 17 • Construction of a 21,083 square foot place of worship including a 6,864 square foot worship area (as well as ancillary areas such as a warming kitchen, r | final major site plan, preliminary major site plan, use variance (d), bulk variance (c), conditional use |  |
+| 2026-12-03 | zoning | The site plan shall provide 6-foot high (deer fenc | The site plan shall provide 6-foot high (deer fence style) fence along rear property line on |  | The site plan shall provide 6-foot high (deer fence style) fence along rear property line on two sides adjoining the building | site plan |  |
+| 2026-12-03 | zoning | The site plan shall propose to remove the current  | The site plan shall propose to remove the current driveway to the property along with the |  | The site plan shall propose to remove the current driveway to the property along with the pipe at the street | site plan |  |
+| 2026-12-03 | zoning | The site plan shall identify the additional planti | The site plan shall identify the additional plantings (6-foot high evergreens) |  | In addition, the following note must be added to the plan, "The spaces identified as "prop. banked spaces" shall not be constructed unless authorization for such improvem | site plan |  |
+| 2026-12-03 | zoning | All utilities will be underground (no poles). Note | All utilities will be underground (no poles). Note to this effect added to the site plan |  | Staff questions these figures (particularly the number during the services): if no more than 80 people will attend services (even on Ramadan) – why does the proposed wors | site plan |  |
+| 2026-12-03 | zoning | No conduct of wedding, funerals, etc. may occur. T | No conduct of wedding, funerals, etc. may occur. The site plan notes that this condition |  | The spiritual leader of [the house of worship] shall be allowed to stay at the house on the Site when he visits the country and house of worship, but no one else shall be | site plan |  |
+| 2026-12-03 | zoning | Applicant shall obtain final site plan approval fr | Applicant shall obtain final site plan approval from the BOARD prior to any construction |  | Per the ordinance, "building height" is measured as the "vertical distance measured from the average elevation of the finished grade at the front of the building to the h | final major site plan |  |
+
+New documents since last digest: 21 (agenda, minutes)
 
 ### Green Brook Township
 
@@ -1485,7 +1617,23 @@ New documents since last digest: 10 (application, ordinance, resolution, site_pl
 ### Manville
 
 
-New documents since last digest: 582 (agenda, minutes, notice, resolution)
+New documents since last digest: 585 (agenda, minutes, notice, resolution)
+
+### Montgomery Township
+
+
+New documents since last digest: 196 (agenda, minutes)
+
+### Peapack and Gladstone
+
+
+**Recent decisions / hearings**
+
+| Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-11-24 | combined | L1-888 |  |  | — | carried |  |
+
+New documents since last digest: 34 (agenda, application, checklist, fee_schedule, notice, other, resolution)
 
 ### Somerville
 
@@ -1495,24 +1643,29 @@ New documents since last digest: 23 (agenda, minutes, ordinance)
 ### Warren Township
 
 
-New documents since last digest: 700 (agenda, minutes)
+New documents since last digest: 702 (agenda, minutes)
 
 ## Sussex County
 
 ### Andover Borough
 
 
-New documents since last digest: 122 (agenda)
+New documents since last digest: 123 (agenda)
 
 ### Andover Township
 
 
-New documents since last digest: 122 (agenda)
+New documents since last digest: 123 (agenda)
 
 ### Franklin Borough
 
 
-New documents since last digest: 2230 (agenda, application, minutes, notice)
+New documents since last digest: 2231 (agenda, application, minutes, notice)
+
+### Green Township
+
+
+New documents since last digest: 343 (agenda, minutes)
 
 ### Hardyston
 
@@ -1522,12 +1675,12 @@ New documents since last digest: 7 (application, minutes, notice, resolution, si
 ### Hopatcong
 
 
-New documents since last digest: 1103 (agenda, application, checklist, fee_schedule, notice, ordinance, resolution, site_plan)
+New documents since last digest: 1105 (agenda, application, checklist, fee_schedule, notice, ordinance, resolution, site_plan)
 
 ### Lafayette Township
 
 
-New documents since last digest: 77 (application, checklist, fee_schedule, minutes, ordinance, resolution, site_plan)
+New documents since last digest: 131 (application, checklist, fee_schedule, minutes, ordinance, resolution, site_plan)
 
 ### Newton
 
@@ -1537,17 +1690,24 @@ New documents since last digest: 63 (agenda, application, minutes, ordinance, si
 ### Ogdensburg
 
 
-New documents since last digest: 39 (application, minutes, notice, ordinance, resolution, site_plan)
+New documents since last digest: 149 (application, minutes, notice, ordinance, resolution, site_plan)
 
 ### Sparta
 
+Upcoming meetings with posted agendas: 2026-12-02  
 
-New documents since last digest: 790 (agenda, minutes)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-02 | planning | 1. Minor Site Plan |  |  |  | minor site plan |  |
+
+New documents since last digest: 794 (agenda, minutes)
 
 ### Stanhope
 
 
-New documents since last digest: 217 (agenda, minutes, notice, resolution)
+New documents since last digest: 259 (agenda, fee_schedule, minutes, notice, ordinance, resolution)
 
 ### Stillwater Township
 
@@ -1557,15 +1717,26 @@ New documents since last digest: 38 (application, checklist, minutes, notice, or
 ### Wantage Township
 
 
-New documents since last digest: 23 (agenda, application, checklist, fee_schedule, minutes, notice, ordinance, resolution)
+New documents since last digest: 79 (application, checklist, fee_schedule, minutes, ordinance, resolution)
 
 ## Union County
 
 ### Berkeley Heights
 
-Upcoming meetings with posted agendas: 2026-12-16  
+Upcoming meetings with posted agendas: 2026-12-01, 2026-12-16  
 
-New documents since last digest: 1034 (agenda, minutes, notice)
+**Coming up**
+
+| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-12-01 | zoning | No subdivision shall be permitted or | No subdivision shall be permitted or |  | construct a whole additional affordable unit, regardless if the fractional unit is less than 0.5 | site plan, subdivision, variance |  |
+| 2026-12-01 | zoning | Completion Schedule (previously known as phasing). | Completion Schedule (previously known as phasing). Final site plan or subdivision |  | Restricted units must use the same building materials and architectural design elements (for example, plumbing, insulation, or siding) as market-rate units of the same un | final major site plan, subdivision |  |
+| 2026-12-01 | zoning | iv. At the time of application, applicant househol | iv. At the time of application, applicant households and/or tenant households shall be |  | However, a two-bedroom apartment shall be eligible for two units of credit if it is restricted to two unrelated individuals. c. A recipient of a Medicaid waiver shall aut | — |  |
+| 2026-12-01 | zoning | a. Site plan, architectural plan, or other plan th |  |  | The total number of units in the project and the number of affordable units. c. The breakdown of the affordable units by or identification of affordable unit locations by | site plan |  |
+| 2026-12-01 | zoning | ii. When an increase in residential density is per | ii. When an increase in residential density is permitted pursuant to a "d" variance |  | Example: If an approval allows four units to be constructed on a site that was zoned for two units, the fees could equal 1.5% of the equalized assessed value on the first | use variance (d) |  |
+| 2026-12-01 | zoning | ii. Developments that have received preliminary or | ii. Developments that have received preliminary or final site plan approval prior to |  | Development fees shall be imposed and collected when an existing structure undergoes a change to a more intense use, is demolished and replaced, or is expanded, if the ex | final major site plan |  |
+
+New documents since last digest: 1039 (agenda, minutes, notice)
 
 ### Clark
 
@@ -1577,19 +1748,17 @@ New documents since last digest: 1034 (agenda, minutes, notice)
 | 2026-11-05 | planning | B21 L17 | Deed of Sub-Division Extension Request |  | — | approved |  |
 | 2026-11-05 | planning | B133 L15 |  |  | site plan | approved |  |
 
-New documents since last digest: 370 (agenda, minutes, notice, ordinance)
+New documents since last digest: 372 (agenda, minutes, notice, ordinance)
 
 ### Cranford
 
-Upcoming meetings with posted agendas: 2026-11-23  
-
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-23 | zoning | ZBA24-006 |  | B505 L2 | Maximum number of stories permitted is 2.5, where existing and proposed is 3 stories | preliminary & final major site plan, use variance (d), bulk variance (c) |  |
 
 New documents since last digest: 145 (agenda, application, minutes, site_plan)
+
+### Elizabeth
+
+
+New documents since last digest: 406 (agenda, notice)
 
 ### Fanwood
 
@@ -1603,26 +1772,18 @@ New documents since last digest: 60 (ordinance, resolution)
 
 ### Kenilworth
 
-Upcoming meetings with posted agendas: 2026-11-24  
 
-**Coming up**
-
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-24 | planning | B12 L9 |  | B12 L9 |  | — |  |
-| 2026-11-24 | planning | 26-006 |  | B76 L12; B76 L11 |  | — |  |
-
-New documents since last digest: 964 (agenda, minutes, notice, resolution)
+New documents since last digest: 967 (agenda, minutes, notice, resolution)
 
 ### Linden
 
 
-New documents since last digest: 18 (application, notice, ordinance, resolution)
+New documents since last digest: 19 (application, notice, ordinance, resolution)
 
 ### Mountainside
 
 
-New documents since last digest: 281 (agenda, minutes)
+New documents since last digest: 283 (agenda, minutes)
 
 ### Plainfield
 
@@ -1631,15 +1792,13 @@ New documents since last digest: 333 (agenda, application, minutes, review_lette
 
 ### Rahway
 
-Upcoming meetings with posted agendas: 2026-11-24  
 
-**Coming up**
+New documents since last digest: 619 (agenda, minutes)
 
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-24 | planning | 08/26 |  | B278 L5, 6, 7, 8 |  | minor subdivision, variance |  |
+### Roselle Park
 
-New documents since last digest: 618 (agenda, minutes)
+
+New documents since last digest: 342 (agenda, minutes, notice)
 
 ### Scotch Plains
 
@@ -1648,31 +1807,39 @@ New documents since last digest: 80 (agenda, minutes, ordinance, resolution)
 
 ### Summit
 
-Upcoming meetings with posted agendas: 2026-11-23, 2026-11-24  
+Upcoming meetings with posted agendas: 2026-12-01  
 
 **Coming up**
 
 | Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
 |---|---|---|---|---|---|---|---|
-| 2026-11-23 | planning | PB-26-288 |  |  | construct 20 residential units in a multifamily building with commercial space on the first floor | preliminary & final major site plan, variance |  |
-| 2026-11-24 | planning | 1. 15 Iris Road: (c) variances for active accessor |  |  |  | variance |  |
-| 2026-11-24 | planning | P315-316 |  |  | construct addition. https://www.digifind-it.com/IDIViewer/ web/viewer.html?file=/Summit/data/historic_resources/Vol%208%20- %201%20Summit%20Avenue%20to%20155%20Woodland%2 | variance |  |
-| 2026-11-24 | planning | 3. 19 Linden Place: (d) variance for FAR and (c) v |  |  | construct garage addition and 2-story addition | variance |  |
-| 2026-11-24 | planning | 4. 141 Springfield Avenue: (c) variances for combi |  |  | demolish the existing single-family dwelling and replace it with a newly constructed two-family dwelling with an attached front facing garage serving each unit and reconf | variance |  |
-| 2026-11-24 | planning | Demolition applications/permits | Demolition applications/permits |  | Demolition applications/permits: • 49 Canoe Brook Parkway: Please be advised we received a permit application for a demolition of single family house at the above address | — |  |
-| 2026-11-24 | planning | Planning Board Applications | Planning Board Applications |  |  | — |  |
+| 2026-12-01 | zoning | Fees Required (35-6.1E) Residential site plan and  | Fees Required (35-6.1E) Residential site plan and subdivision fees |  | Minor subdivision $500 $1500 + $500/lot $300 + $200/lot Site plans Preliminary $500 $250 + $250/lot $2,500 + 50/lot or dwelling unit Final 75% of preliminary fee $1,000 + | site plan, minor subdivision, major subdivision, concept / informal review |  |
+| 2026-12-01 | zoning | Commercial/industrial development applications | Commercial/industrial development applications |  | 18 * If an application involves 10 or more acres, an additional $100 will be assessed for each acre, or fraction thereof, in excess of 10 acres | minor subdivision, major subdivision, concept / informal review |  |
+| 2026-12-01 | zoning | One- and two-family development applications | One- and two-family development applications |  | (Latest additions are indicated by underline, deletions by strikethrough) Page 5 Packet Pg | site plan, final major subdivision, use variance (d), bulk variance (c), conditional use, interpretation |  |
+| 2026-12-01 | zoning | Residential site plan and subdivision fees | Residential site plan and subdivision fees |  | Minor subdivision $500 $1500 300 + $500 200/lot Site plans Preliminary $500 250 + $250/lot $2,500 + 50/lot or dwelling unit Final 75% of preliminary fee $1,000 + $50/lot | site plan, minor subdivision, major subdivision, concept / informal review |  |
+| 2026-12-01 | zoning | the Development Regulations | the Development Regulations |  | Phase 2 BIKE Project) | subdivision |  |
+| 2026-12-01 | zoning | 375-000-515P | 375-000-515 P&ST Contracted Forester 30,000.00 |  |  | — |  |
+| 2026-12-01 | zoning | 24-3857P | with Millennium Strategies, LLC for Grant Writing Services with a January 1, 2024 |  | 81 11.A.4.a Attachment: Millennium Contract Extension Proposal 2027 (12836 : Approve 1-Year Contract Extension - Grant Writing Services - Not to Exceed 11.A.4.b Attachmen | — |  |
+| 2026-12-01 | zoning | 24-3896P | Contract #24-3896P to Evoqua Water Technologies LLC for the Purchase and Delivery of Odor |  | (-$23,972.52) | — |  |
+| 2026-12-01 | zoning | P4002/25 | FINANCE 26-02254 1 REFUND O/P 4002/25 4TH QTR 1,786.38 6-01-55-205-000-000 REFUND 4TH QTR |  |  | — |  |
+| 2026-12-01 | zoning | ZB-19-1992 | WORKS 26-02230 1 INSPECT FEE RELEASE ZB-19-1992 2,148.00 T-03-56-286-000-086 REFUND |  | 138 November 24, 2026 City of Summit Page No: 12.C.11.a 17 01:40 PM Received P.O. Batch Listing By Vendor Id Vendor Contract Rcvd Date Batch Id PO # Item Description Amou | — |  |
+| 2026-12-01 | zoning | ZB-26-2338 | WORKS 26-00060 35 11.2.26 ZB-26-2338 95.00 T-03-56-286-000-084 110226 |  |  | — |  |
+| 2026-12-01 | zoning | ZB-26-2349 | WORKS 26-00060 36 11.2.26 ZB-26-2349 95.00 T-03-56-286-000-084 110226 |  | 500.00 6-01-26-300-000-216 261895220 PW Storm Water Licenses P.O. Total: 510.00 UNIONC64 UNION COUNTY UTILITES AUTHORIT 12/01/26 WORKS 26-02277 1 Oct Tipping Fees 81,442 | — |  |
+| 2026-12-01 | zoning | FOR2027-2028 | following |  | G. Approval to accept the donation from the Franklin School PTO in the amount of $11,425 to fund the spring 2026 school enrichment program Approval to accept the donation | — |  |
+| 2026-12-01 | zoning | 11-12S | S/C2 & Chelsea Art when date of trip |  | 167 Communication: Summit Board of Education - Minutes 10-8-26 (Minutes, Reports, Etc. from the 6th Grade Team STOKES/ 300 over 2 trips John Ciferni Building LCJSMS .- 10 | — |  |
 
-New documents since last digest: 1344 (agenda, application, site_plan)
+New documents since last digest: 1351 (agenda, application, site_plan)
 
 ### Union
 
 
-New documents since last digest: 767 (agenda, minutes, notice)
+New documents since last digest: 769 (agenda, minutes, notice)
 
 ### Westfield
 
+Upcoming meetings with posted agendas: 2026-12-01  
 
-New documents since last digest: 639 (agenda, minutes)
+New documents since last digest: 640 (agenda, minutes)
 
 ## Warren County
 
@@ -1688,25 +1855,26 @@ New documents since last digest: 106 (agenda, application, fee_schedule, minutes
 
 ### Hackettstown
 
-Upcoming meetings with posted agendas: 2026-11-24  
 
-**Coming up**
+New documents since last digest: 512 (agenda, minutes)
 
-| Date | Board | Application | Applicant | Block/Lot | What's proposed | Types | Professionals |
-|---|---|---|---|---|---|---|---|
-| 2026-11-24 | combined | 2026-06 | L. Moises &amp; R. Cajamara |  |  | minor subdivision, use variance (d), bulk variance (c) |  |
-| 2026-11-24 | combined | 2026-12 | John Malley |  |  | — |  |
-| 2026-11-24 | combined | 2026-13 | Richard and Nancy Burke |  |  | — |  |
+### Independence Township
 
-New documents since last digest: 468 (agenda, minutes)
+
+New documents since last digest: 312 (agenda, minutes, ordinance, resolution)
 
 ### Mansfield Township
 
 
-New documents since last digest: 57 (agenda, minutes, notice, resolution)
+**Recent decisions / hearings**
+
+| Date | Board | Application | Applicant | What's proposed | Types | Outcome | Professionals |
+|---|---|---|---|---|---|---|---|
+| 2026-11-03 | combined | Resolution 2026-11-3 Award of Contract - A&K Equip |  |  | — | heard |  |
+
+New documents since last digest: 218 (agenda, minutes, notice, resolution)
 
 ### Phillipsburg
 
-Upcoming meetings with posted agendas: 2026-11-23  
 
-New documents since last digest: 502 (agenda, minutes, notice)
+New documents since last digest: 503 (agenda, minutes, notice)
