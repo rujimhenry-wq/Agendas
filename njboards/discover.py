@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import re
+import time
 from collections import deque
 from dataclasses import dataclass, field
 from typing import Optional
@@ -122,8 +123,18 @@ def discover(fetcher: Fetcher, homepage: str, max_pages: Optional[int] = None,
         disc.boards.append({"kind": b["kind"], "name": b.get("name") or f"{b['kind'].title()} Board", "url": b["url"], "source": "manual"})
     docs: dict[str, DocLink] = {}
     adapters_run: set[str] = set()
+    deadline = time.monotonic() + SETTINGS.crawl_budget_seconds
 
-    while queue and disc.pages_visited < max_pages:
+    def out_of_time() -> bool:
+        # a site that answers every page with a challenge or stalls (one town held a run for 90 minutes)
+        # must not block the other towns; stop crawling and say so in discovery.json
+        if time.monotonic() < deadline:
+            return False
+        if not disc.errors or not disc.errors[-1].startswith("crawl time budget"):
+            disc.errors.append(f"crawl time budget of {SETTINGS.crawl_budget_seconds:.0f}s exhausted after {disc.pages_visited} pages")
+        return True
+
+    while queue and disc.pages_visited < max_pages and not out_of_time():
         url, depth, hint, ltext = queue.popleft()
         if url in seen:
             continue
@@ -221,9 +232,11 @@ def discover(fetcher: Fetcher, homepage: str, max_pages: Optional[int] = None,
                     # pages linked from a board page inherit its kind unless they name another board
                     queue.append((nu, depth + 1, lc.board_kind or page_board, text))
     # menus rendered by JavaScript hide the board pages from a plain crawl: probe the usual paths
-    if not disc.boards and disc.pages_visited < max_pages:
+    if not disc.boards and disc.pages_visited < max_pages and not out_of_time():
         base = homepage.rstrip("/")
         for path in COMMON_PATHS:
+            if out_of_time():
+                break
             u = normalize_url(base + path)
             if u in seen:
                 continue
@@ -249,7 +262,7 @@ def discover(fetcher: Fetcher, homepage: str, max_pages: Optional[int] = None,
             if len(disc.boards) >= 2:
                 break
         # crawl what the probes turned up
-        while queue and disc.pages_visited < max_pages:
+        while queue and disc.pages_visited < max_pages and not out_of_time():
             url, depth, hint, ltext = queue.popleft()
             if url in seen:
                 continue
